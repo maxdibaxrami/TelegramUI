@@ -41,7 +41,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
         className={classNames(
           styles.wrapper,
           platform === 'ios' && styles['wrapper--ios'],
-          className
+          className,
         )}
       >
         <TypographyComponent
@@ -54,5 +54,5 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
         <Icon20ChevronDown aria-hidden className={styles.chevron} />
       </FormInput>
     );
-  }
+  },
 );

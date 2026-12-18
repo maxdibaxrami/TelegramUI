@@ -21,7 +21,7 @@ export const simulateReactInput = (
 
     const event = new Event('input', { bubbles: true });
     target.dispatchEvent(event);
-  } catch (error) {
+  } catch {
     // Silently ignore errors - no dev mode check to avoid build issues
   }
 };

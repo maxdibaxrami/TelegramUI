@@ -1,7 +1,9 @@
 import { HTMLAttributes } from 'react';
-import { classNames } from 'helpers/classNames';
-import { Caption } from 'components/Typography/Caption/Caption';
 import styles from './StatusBadge.module.css';
+
+import { classNames } from 'helpers/classNames';
+
+import { Caption } from 'components/Typography/Caption/Caption';
 
 export interface StatusBadgeProps extends HTMLAttributes<HTMLSpanElement> {
   /** Semantic status used to style the label. Provide text describing the status. */

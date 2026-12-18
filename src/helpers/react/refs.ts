@@ -1,11 +1,11 @@
-import { MutableRefObject, Ref, RefObject } from 'react';
+import { Ref, RefObject } from 'react';
 
 export const setRef = <T>(element: T | null, ref?: Ref<T>): void => {
   if (ref) {
     if (typeof ref === 'function') {
       ref(element);
     } else {
-      (ref as MutableRefObject<T | null>).current = element;
+      ref.current = element;
     }
   }
 };

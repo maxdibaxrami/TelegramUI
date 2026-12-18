@@ -30,7 +30,7 @@ const preview: Preview = {
       defaultValue: 'base',
       toolbar: {
         icon: 'mobile',
-        items: ['base', 'ios'],
+        items: [{ value: 'base', title: 'Android / Base' }, { value: 'ios', title: 'iOS' }],
         title: 'Platform',
         dynamicTitle: true,
       },

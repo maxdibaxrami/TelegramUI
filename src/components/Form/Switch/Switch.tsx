@@ -30,7 +30,7 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
           styles.wrapper,
           platformStyles[platform],
           disabled && styles['wrapper--disabled'],
-          className
+          className,
         )}
       >
         <VisuallyHidden
@@ -46,5 +46,5 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
         {children}
       </label>
     );
-  }
+  },
 );

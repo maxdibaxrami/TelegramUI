@@ -4,6 +4,7 @@ import {
   InputHTMLAttributes,
   KeyboardEvent,
   MouseEvent,
+  ReactElement,
   RefObject,
 } from 'react';
 import styles from './MultiselectBase.module.css';
@@ -28,7 +29,7 @@ import { renderChipDefault } from './constants';
 
 export interface MultiselectBaseProps extends InputHTMLAttributes<HTMLInputElement> {
   /** Custom function to render Chip component. */
-  renderChip?: (props: ChipProps) => React.ReactElement;
+  renderChip?: (props: ChipProps) => ReactElement;
   /** Ref to the input element within the multiselect base. */
   inputRef: RefObject<HTMLInputElement | null>;
   /** Array of selected options (chips). */

@@ -25,8 +25,7 @@
     "format:fix": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md,mdx}\"",
     "dev": "storybook dev -p 6006",
     "storybook:build": "storybook build",
-    "build:library": "vite build --config scripts/vite.config.ts && npm run build:types",
-    "watch": "vite build --watch --config scripts/vite.config.ts"
+    "build:library": "vite build --config scripts/vite.config.ts && npm run build:types"
   },
   "repository": {
     "type": "git",

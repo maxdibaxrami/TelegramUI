@@ -48,7 +48,7 @@ export const TabbarItem = ({
         styles.wrapper,
         platform === 'ios' && styles['wrapper--ios'],
         selected && styles['wrapper--selected'],
-        className
+        className,
       )}
       {...restProps}
     >

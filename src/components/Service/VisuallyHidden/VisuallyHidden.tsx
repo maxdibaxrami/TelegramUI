@@ -1,4 +1,4 @@
-import React, { AllHTMLAttributes, ElementType, forwardRef } from 'react';
+import { AllHTMLAttributes, ElementType, forwardRef } from 'react';
 import styles from './VisuallyHidden.module.css';
 
 import { classNames } from 'helpers/classNames';

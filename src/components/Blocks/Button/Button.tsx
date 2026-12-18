@@ -74,7 +74,7 @@ export const Button = forwardRef(
       Component = 'button',
       ...restProps
     }: ButtonProps,
-    ref
+    ref,
   ) => {
     const platform = usePlatform();
 
@@ -90,7 +90,7 @@ export const Button = forwardRef(
           platform === 'ios' && styles['wrapper--ios'],
           stretched && styles['wrapper--stretched'],
           loading && styles['wrapper--loading'],
-          className
+          className,
         )}
         {...restProps}
       >
@@ -102,5 +102,5 @@ export const Button = forwardRef(
         {hasReactNode(after) && <div className={styles.after}>{after}</div>}
       </Tappable>
     );
-  }
+  },
 );
