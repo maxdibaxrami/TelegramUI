@@ -30,13 +30,14 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
           styles.wrapper,
           platformStyles[platform],
           disabled && styles['wrapper--disabled'],
-          className,
+          className
         )}
       >
         <VisuallyHidden
           {...restProps}
           Component="input"
           type="checkbox"
+          role="switch"
           className={styles.input}
           disabled={disabled}
           ref={ref}
@@ -45,5 +46,5 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
         {children}
       </label>
     );
-  },
+  }
 );

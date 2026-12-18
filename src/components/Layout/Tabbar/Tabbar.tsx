@@ -1,18 +1,21 @@
 'use client';
 
-import { HTMLAttributes, ReactElement } from 'react';
+import { ReactElement } from 'react';
 import styles from './Tabbar.module.css';
 
 import { classNames } from 'helpers/classNames';
 import { usePlatform } from 'hooks/usePlatform';
 
-import { FixedLayout } from 'components/Layout/FixedLayout/FixedLayout';
+import {
+  FixedLayout,
+  FixedLayoutProps,
+} from 'components/Layout/FixedLayout/FixedLayout';
 import {
   TabbarItem,
   TabbarItemProps,
 } from './components/TabbarItem/TabbarItem';
 
-export interface TabbarProps extends HTMLAttributes<HTMLDivElement> {
+export interface TabbarProps extends FixedLayoutProps {
   /** The child elements of the Tabbar, expected to be `Tabbar.Item` components. */
   children: ReactElement<TabbarItemProps>[];
 }
@@ -32,7 +35,7 @@ export const Tabbar = ({ children, className, ...restProps }: TabbarProps) => {
       className={classNames(
         styles.wrapper,
         platform === 'ios' && styles['wrapper--ios'],
-        className,
+        className
       )}
       {...restProps}
     >

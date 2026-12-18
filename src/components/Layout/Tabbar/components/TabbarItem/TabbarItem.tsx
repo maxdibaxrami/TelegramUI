@@ -1,6 +1,6 @@
 'use client';
 
-import { ButtonHTMLAttributes, ReactNode } from 'react';
+import { AllHTMLAttributes, ElementType, ReactNode } from 'react';
 import styles from './TabbarItem.module.css';
 
 import { classNames } from 'helpers/classNames';
@@ -10,9 +10,11 @@ import { usePlatform } from 'hooks/usePlatform';
 import { Tappable } from 'components/Service/Tappable/Tappable';
 import { Caption } from 'components/Typography/Caption/Caption';
 
-export interface TabbarItemProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+export interface TabbarItemProps extends AllHTMLAttributes<HTMLElement> {
   /** Indicates whether the tab is selected or active. */
   selected?: boolean;
+  /** Element or routing component used for the tab. */
+  Component?: ElementType;
   /** The text displayed on the tab. */
   text?: string;
   /** The icon displayed on the tab. It should be passed as a ReactNode with dimensions of 28x28. */
@@ -28,6 +30,8 @@ export interface TabbarItemProps extends ButtonHTMLAttributes<HTMLButtonElement>
  */
 export const TabbarItem = ({
   selected,
+  Component = 'button',
+  type,
   text,
   children,
   className,
@@ -37,13 +41,14 @@ export const TabbarItem = ({
 
   return (
     <Tappable
-      Component="button"
+      Component={Component}
+      type={Component === 'button' ? type || 'button' : undefined}
       interactiveAnimation="opacity"
       className={classNames(
         styles.wrapper,
         platform === 'ios' && styles['wrapper--ios'],
         selected && styles['wrapper--selected'],
-        className,
+        className
       )}
       {...restProps}
     >

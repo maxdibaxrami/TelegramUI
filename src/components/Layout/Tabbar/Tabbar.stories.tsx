@@ -61,3 +61,25 @@ export const Playground: StoryObj<TabbarProps> = {
     ),
   ],
 };
+
+export const NavigationLinks: StoryObj<TabbarProps> = {
+  render: () => (
+    <Tabbar Component="nav" aria-label="Main navigation">
+      <Tabbar.Item
+        Component="a"
+        href="#devices"
+        aria-current="page"
+        text="Devices"
+        selected
+      >
+        <Icon28Devices />
+      </Tabbar.Item>
+      <Tabbar.Item Component="a" href="#chat" text="Chat">
+        <Icon28Chat />
+      </Tabbar.Item>
+      <Tabbar.Item Component="a" href="#stats" text="Stats">
+        <Icon28Stats />
+      </Tabbar.Item>
+    </Tabbar>
+  ),
+};

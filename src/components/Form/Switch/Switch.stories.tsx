@@ -39,3 +39,7 @@ export const WithCell: Story = {
     </Cell>
   ),
 } satisfies Story;
+
+export const AccessibleToggle: Story = {
+  args: { 'aria-label': 'Notifications', defaultChecked: false },
+};

@@ -13,6 +13,7 @@
   margin: 0;
   border: none;
   background: transparent;
+  text-decoration: none;
 
   transition: 0.15s ease-out;
   color: var(--tgui--secondary_hint_color);
