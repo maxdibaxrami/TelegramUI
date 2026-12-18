@@ -5,6 +5,8 @@ export const AppRootDecorator: Decorator = (Story, context) => (
   <AppRoot
     platform={context.globals.platform}
     appearance={context.globals.theme}
+    dir={context.globals.direction === 'rtl' ? 'rtl' : 'ltr'}
+    lang={context.globals.direction === 'rtl' ? 'fa' : 'en'}
   >
     <Story />
   </AppRoot>

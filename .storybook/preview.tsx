@@ -35,6 +35,17 @@ const preview: Preview = {
         dynamicTitle: true,
       },
     },
+    direction: {
+      description: 'Text direction',
+      toolbar: {
+        title: 'Direction',
+        items: [
+          { value: 'ltr', title: 'English (LTR)' },
+          { value: 'rtl', title: 'Persian (RTL)' },
+        ],
+        dynamicTitle: true,
+      },
+    },
     theme: {
       description: 'Global theme for components',
       defaultValue: 'light',
@@ -47,13 +58,11 @@ const preview: Preview = {
     },
   },
 
-  decorators: [
-    StrictDecorator,
-    AppRootDecorator,
-    AppearanceDecorator,
-  ],
+  initialGlobals: { platform: 'base', theme: 'light', direction: 'ltr' },
 
-  tags: ['autodocs']
+  decorators: [StrictDecorator, AppRootDecorator, AppearanceDecorator],
+
+  tags: ['autodocs'],
 };
 
 export default preview;

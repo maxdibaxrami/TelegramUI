@@ -1,4 +1,4 @@
-import { fileURLToPath } from "node:url";
+import { fileURLToPath } from 'node:url';
 import type { StorybookConfig } from '@storybook/react-vite';
 import { dirname, join } from 'path';
 
@@ -7,7 +7,11 @@ const __dirname = dirname(__filename);
 
 const config: StorybookConfig = {
   stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|mjs|ts|tsx)'],
-  addons: ['@storybook/addon-links', '@storybook/addon-docs'],
+  addons: [
+    '@storybook/addon-links',
+    '@storybook/addon-docs',
+    '@storybook/addon-a11y',
+  ],
 
   framework: {
     name: '@storybook/react-vite',
@@ -15,7 +19,7 @@ const config: StorybookConfig = {
   },
 
   docs: {
-    defaultName: 'Documentation'
+    defaultName: 'Documentation',
   },
 
   typescript: {
@@ -42,11 +46,11 @@ const config: StorybookConfig = {
     config.resolve = config.resolve || {};
     config.resolve.alias = {
       ...config.resolve.alias,
-      'components': join(__dirname, '../src/components'),
-      'helpers': join(__dirname, '../src/helpers'),
-      'hooks': join(__dirname, '../src/hooks'),
-      'icons': join(__dirname, '../src/icons'),
-      'types': join(__dirname, '../src/types'),
+      components: join(__dirname, '../src/components'),
+      helpers: join(__dirname, '../src/helpers'),
+      hooks: join(__dirname, '../src/hooks'),
+      icons: join(__dirname, '../src/icons'),
+      types: join(__dirname, '../src/types'),
       // Only alias our local storybook/controls, not all storybook/* imports
       'storybook/controls': join(__dirname, '../src/storybook/controls'),
     };

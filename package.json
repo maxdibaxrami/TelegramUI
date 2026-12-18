@@ -2,38 +2,31 @@
   "name": "@telegram-apps/telegram-ui",
   "version": "2.1.13",
   "description": "World-class, ultimate UI developer toolkit.",
-  "main": "dist/cjs/index.js",
-  "module": "dist/index.js",
-  "typings": "dist/index.d.ts",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
   "files": [
     "./dist"
   ],
   "sideEffects": [
-    "./dist/index.js",
-    "./dist/cjs/index.js"
+    "**/*.css"
   ],
   "engines": {
     "node": ">=20.0.0",
     "npm": ">=9.0.0"
   },
   "scripts": {
-    "build": "npm run test && npm run build:types && concurrently 'npm run swc:es6' 'npm run swc:cjs' && npm run build:css",
+    "build": "npm run test && npm run build:library",
     "test": "vitest run",
     "test:ui": "vitest --ui",
-    "build:types": "concurrently 'npm run tsc:*'",
-    "swc-base": "cross-env NODE_ENV=production swc src/ --config-file package.swcrc --extensions .tsx,.jsx,.ts,.js --strip-leading-paths",
-    "swc:es6": "npm run swc-base -- -d dist -s",
-    "swc:cjs": "npm run swc-base -- -d dist/cjs -s -C module.type=commonjs",
-    "build:css": "vite build --config scripts/vite.css.config.ts && rm -f dist/_css_entry.mjs",
-    "tsc:es6": "cross-env NODE_ENV=production tsc --emitDeclarationOnly --declaration -p tsconfig.dist.json && tsc-alias",
-    "tsc:cjs": "cross-env NODE_ENV=production tsc --emitDeclarationOnly --declaration --outDir dist/cjs/ -p tsconfig.dist.json && tsc-alias",
+    "build:types": "tsc --emitDeclarationOnly --declaration -p tsconfig.dist.json && tsc-alias -p tsconfig.dist.json",
     "lint": "eslint src/ --max-warnings=0",
     "lint:fix": "eslint src/ --fix",
     "format": "prettier --check \"src/**/*.{ts,tsx,js,jsx,json,css,md,mdx}\"",
     "format:fix": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md,mdx}\"",
-    "dev": "storybook dev -p 6006 --docs",
-    "storybook:build": "storybook build --docs",
-    "storybook:publish": "rsync ./storybook-static/ xelene:/var/www/tgui.xelene.me -avz --exclude .git/ --exclude node_modules/"
+    "dev": "storybook dev -p 6006",
+    "storybook:build": "storybook build",
+    "build:library": "vite build --config scripts/vite.config.ts && npm run build:types",
+    "watch": "vite build --watch --config scripts/vite.config.ts"
   },
   "repository": {
     "type": "git",
@@ -52,19 +45,17 @@
   "devDependencies": {
     "@eslint/compat": "^2.0.2",
     "@eslint/js": "^9.39.2",
+    "@storybook/addon-a11y": "^10.2.8",
     "@storybook/addon-docs": "^10.2.8",
     "@storybook/addon-links": "^10.2.8",
+    "@storybook/react": "^10.2.8",
     "@storybook/react-vite": "^10.2.8",
-    "@swc/cli": "^0.8.0",
-    "@swc/core": "^1.15.11",
     "@twa-dev/types": "^8.0.2",
     "@types/eslint": "^9",
     "@types/node": "^25.2.3",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
     "@vitest/ui": "^4.0.18",
-    "concurrently": "^9.2.1",
-    "cross-env": "^10.1.0",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.1.8",
     "eslint-import-resolver-typescript": "^4.4.4",
@@ -77,9 +68,9 @@
     "eslint-plugin-storybook": "10.2.8",
     "globals": "^17.3.0",
     "prettier": "^3.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "storybook": "^10.2.8",
-    "swc-plugin-css-modules": "^8.0.0",
-    "swc-plugin-transform-remove-imports": "^8.3.0",
     "tsc-alias": "^1.8.16",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.56.0",
@@ -87,12 +78,22 @@
     "vitest": "^4.0.18"
   },
   "dependencies": {
+    "@floating-ui/core": "^1.7.4",
     "@floating-ui/react-dom": "^2.1.7",
-    "@swc/helpers": "^0.5.18",
+    "@floating-ui/utils": "^0.2.10",
     "vaul": "^1.1.2"
   },
   "resolutions": {
     "@types/react": "^19",
     "@types/react-dom": "^19"
+  },
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./dist/styles.css": "./dist/styles.css"
   }
 }

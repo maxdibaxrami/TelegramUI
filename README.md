@@ -82,3 +82,10 @@ Contributions are welcome! To contribute, fork the repository, make your changes
 This Telegram UI Kit is available under the [MIT License](https://opensource.org/license/mit). Use it freely in both personal and commercial projects.
 
 The library was skillfully crafted by [mainsmirnov](https://github.com/mainsmirnov), with the generous sponsorship of [TON Foundation](https://github.com/ton-society/grants-and-bounties/issues/364).
+
+
+## Source development
+
+This fork tracks the React 19 modernization of TelegramUI. In the Sotial monorepo, use `pnpm storybook` to develop components and `pnpm build:ui` to build the application-consumed package. From a standalone checkout, use `npm ci`, `npm run dev`, `npm run build`, and `npm run storybook:build`.
+
+Add stories alongside components. The toolbar provides iOS/base platform, light/dark appearance, and LTR/RTL direction. The Accessibility panel reports issues in the active story. Keep changes reusable and use the TelegramUI theme tokens so they can be contributed upstream.
