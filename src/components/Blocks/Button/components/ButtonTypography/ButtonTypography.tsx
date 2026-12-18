@@ -11,8 +11,8 @@ export const ButtonTypography = ({
   ...restProps
 }: ButtonTypographyProps) => {
   if (size === 'l') {
-    return <Text weight="2" {...restProps} />;
+    return <Text Component="span" weight="2" {...restProps} />;
   }
 
-  return <Subheadline level="2" weight="2" {...restProps} />;
+  return <Subheadline Component="span" level="2" weight="2" {...restProps} />;
 };

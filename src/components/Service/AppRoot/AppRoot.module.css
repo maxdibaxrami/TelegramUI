@@ -69,6 +69,10 @@
   --tgui--card_bg_color: #ffffff;
   --tgui--secondary_hint_color: #a2acb0;
   --tgui--secondary_fill: rgba(67, 120, 255, 0.1);
+  --tgui--status_success_color: #197448;
+  --tgui--status_success_bg: #d7f4e3;
+  --tgui--status_warning_color: #824d09;
+  --tgui--status_warning_bg: #fff0d4;
   --tgui--green: #31d158;
   --tgui--destructive_background: #e53935;
   --tgui--primary_code_highlight: #4378ff;
@@ -142,6 +146,10 @@
   --tgui--card_bg_color: #242424;
   --tgui--secondary_hint_color: #78797e;
   --tgui--secondary_fill: rgba(41, 144, 255, 0.15);
+  --tgui--status_success_color: #b7f5ce;
+  --tgui--status_success_bg: #1d4730;
+  --tgui--status_warning_color: #ffda8a;
+  --tgui--status_warning_bg: #493919;
   --tgui--green: #32e55e;
   --tgui--destructive_background: rgba(255, 35, 35, 0.02);
   --tgui--primary_code_highlight: #2990ff;

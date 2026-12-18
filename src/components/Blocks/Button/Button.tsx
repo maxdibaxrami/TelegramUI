@@ -24,7 +24,14 @@ export interface ButtonProps extends Omit<
   /** If true, stretches the button to fill the width with its container. */
   stretched?: boolean;
   /** Defines the button's visual style, affecting its background and text color. */
-  mode?: 'filled' | 'bezeled' | 'plain' | 'gray' | 'outline' | 'white';
+  mode?:
+    | 'filled'
+    | 'bezeled'
+    | 'plain'
+    | 'gray'
+    | 'outline'
+    | 'white'
+    | 'destructive';
   /** Displays a loading indicator in place of the button content when true. */
   loading?: boolean;
   /** Disables the button, preventing user interactions, when true. */
@@ -40,6 +47,7 @@ const modeStyles = {
   gray: styles['wrapper--gray'],
   outline: styles['wrapper--outline'],
   white: styles['wrapper--white'],
+  destructive: styles['wrapper--destructive'],
 };
 
 const sizeStyles = {
@@ -66,14 +74,14 @@ export const Button = forwardRef(
       Component = 'button',
       ...restProps
     }: ButtonProps,
-    ref,
+    ref
   ) => {
     const platform = usePlatform();
 
     return (
       <Tappable
         ref={ref}
-        type={type || 'button'}
+        type={Component === 'button' ? type || 'button' : type}
         Component={Component}
         className={classNames(
           styles.wrapper,
@@ -82,7 +90,7 @@ export const Button = forwardRef(
           platform === 'ios' && styles['wrapper--ios'],
           stretched && styles['wrapper--stretched'],
           loading && styles['wrapper--loading'],
-          className,
+          className
         )}
         {...restProps}
       >
@@ -94,5 +102,5 @@ export const Button = forwardRef(
         {hasReactNode(after) && <div className={styles.after}>{after}</div>}
       </Tappable>
     );
-  },
+  }
 );

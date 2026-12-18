@@ -52,3 +52,7 @@ export const Link: Story = {
     Component: 'a',
   },
 } satisfies Story;
+
+export const Destructive: Story = {
+  args: { mode: 'destructive', children: 'Revoke session' },
+};

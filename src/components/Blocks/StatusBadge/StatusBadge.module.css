@@ -1,0 +1,31 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--tgui--text_color);
+  background: var(--tgui--plain_background);
+}
+
+.accent {
+  color: var(--tgui--link_color);
+  background: var(--tgui--secondary_fill);
+}
+.success {
+  color: var(--tgui--status_success_color);
+  background: var(--tgui--status_success_bg);
+}
+.warning {
+  color: var(--tgui--status_warning_color);
+  background: var(--tgui--status_warning_bg);
+}
+.danger {
+  color: var(--tgui--destructive_text_color);
+  background: color-mix(
+    in srgb,
+    var(--tgui--destructive_text_color) 12%,
+    transparent
+  );
+}

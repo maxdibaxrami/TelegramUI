@@ -40,3 +40,5 @@ export type { StepsProps } from './Steps/Steps';
 export { Steps } from './Steps/Steps';
 export type { TimelineProps } from './Timeline/Timeline';
 export { Timeline } from './Timeline/Timeline';
+export type { StatusBadgeProps } from './StatusBadge/StatusBadge';
+export { StatusBadge } from './StatusBadge/StatusBadge';

@@ -84,6 +84,17 @@
   background: var(--tgui--button_color);
 }
 
+.wrapper--destructive {
+  --tgui--button--hovered-opacity: 0.1;
+  --tgui--button--spinner-color: var(--tgui--destructive_text_color);
+  color: var(--tgui--destructive_text_color);
+  background: color-mix(
+    in srgb,
+    var(--tgui--destructive_text_color) 12%,
+    transparent
+  );
+}
+
 .wrapper--bezeled {
   --tgui--button--hovered-opacity: 0.07;
   --tgui--button--spinner-color: var(--tgui--link_color);
