@@ -51,6 +51,7 @@ const config: StorybookConfig = {
       hooks: join(__dirname, '../src/hooks'),
       icons: join(__dirname, '../src/icons'),
       types: join(__dirname, '../src/types'),
+      styles: join(__dirname, '../src/styles'),
       // Only alias our local storybook/controls, not all storybook/* imports
       'storybook/controls': join(__dirname, '../src/storybook/controls'),
     };

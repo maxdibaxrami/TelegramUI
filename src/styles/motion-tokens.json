@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-19",
+  "repositories": {
+    "ios": {
+      "repository": "TelegramMessenger/Telegram-iOS",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "license": "GPL-2.0-or-later",
+      "role": "Primary native visual reference"
+    },
+    "android": {
+      "repository": "TelegramMessenger/Telegram-Android",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "license": "GPL-2.0-or-later",
+      "role": "Native Android reference"
+    },
+    "weba": {
+      "repository": "Ajaxy/telegram-tt",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "license": "GPL-3.0",
+      "role": "Primary browser implementation reference"
+    },
+    "webk": {
+      "repository": "morethanwords/tweb",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "license": "GPL-3.0",
+      "role": "Secondary browser reference"
+    },
+    "desktop": {
+      "repository": "telegramdesktop/tdesktop",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "license": "GPL-3.0",
+      "role": "Desktop density and palette reference"
+    }
+  },
+  "sourceReferences": {
+    "ios-tab-motion": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        728,
+        803
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift#L728-L803",
+      "evidence": "Selection updates use 0.4-second springs"
+    },
+    "ios-sheet-motion": {
+      "repository": "ios",
+      "path": "submodules/Components/SheetComponent/Sources/SheetComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        337,
+        405
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Components/SheetComponent/Sources/SheetComponent.swift#L337-L405",
+      "evidence": "0.4-second enter spring, 0.3-second dim, 0.35-second custom release spring"
+    },
+    "ios-shimmer": {
+      "repository": "ios",
+      "path": "submodules/ShimmerEffect/Sources/ShimmerEffect.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        158,
+        168
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/ShimmerEffect/Sources/ShimmerEffect.swift#L158-L168",
+      "evidence": "1.3-second default shimmer duration"
+    },
+    "ios-spring": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/NavigationTransitionSpring.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        17,
+        43
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/NavigationTransitionSpring.swift#L17-L43",
+      "evidence": "Response, damping ratio, spring mass, stiffness and damping conversion"
+    },
+    "ios-gesture": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/InteractiveTransitionGestureRecognizer.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        139,
+        201
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/InteractiveTransitionGestureRecognizer.swift#L139-L201",
+      "evidence": "16 pt edge width, 2 pt movement and 2:1 directional threshold"
+    },
+    "ios-nav-transition": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/NavigationTransitionCoordinator.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        337,
+        354
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/NavigationTransitionCoordinator.swift#L337-L354",
+      "evidence": "Navigation offset and 0.3 parallax factor"
+    },
+    "ios-expansion": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/NavigationExpansionTransition/Sources/ExpansionChoreography.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/NavigationExpansionTransition/Sources/ExpansionChoreography.swift",
+      "evidence": "Shared-origin expansion choreography"
+    },
+    "android-tab-motion": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        369,
+        450
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java#L369-L450",
+      "evidence": "250 stiffness, damping ratio 0.25, 380 ms quint easing plus AndroidX springs"
+    },
+    "android-switch-motion": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        241,
+        256
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java#L241-L256",
+      "evidence": "200 ms switch and icon animation"
+    },
+    "android-curves": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/CubicBezierInterpolator.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        11,
+        16
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/CubicBezierInterpolator.java#L11-L16",
+      "evidence": "Bezier curves including quint out and back"
+    },
+    "android-material": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/blur3/LiquidGlassEffect.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        16,
+        118
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/blur3/LiquidGlassEffect.java#L16-L118",
+      "evidence": "RenderNode native glass and rounded shape processing"
+    },
+    "weba-motion": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        397,
+        425
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L397-L425",
+      "evidence": "Slide and layer timing tokens, iOS and Android overrides"
+    },
+    "weba-menu": {
+      "repository": "weba",
+      "path": "src/components/ui/Menu.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        40,
+        55
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Menu.scss#L40-L55",
+      "evidence": "216 px menu minimum, 8 px padding, 150 ms opacity/scale"
+    },
+    "weba-story": {
+      "repository": "weba",
+      "path": "src/components/story/StoryProgress.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        36
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/story/StoryProgress.module.scss#L1-L36",
+      "evidence": "6-second default image progress, 2 px radius"
+    },
+    "weba-skeleton": {
+      "repository": "weba",
+      "path": "src/components/ui/placeholder/Skeleton.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        7,
+        69
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/placeholder/Skeleton.scss#L7-L69",
+      "evidence": "2-second pulse/wave, 0.5-second pulse delay, radius tokens"
+    },
+    "weba-spinner": {
+      "repository": "weba",
+      "path": "src/components/ui/Spinner.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        75,
+        83
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Spinner.module.scss#L75-L83",
+      "evidence": "1-second spinner period"
+    },
+    "weba-swipe": {
+      "repository": "weba",
+      "path": "src/util/swipeController.ts",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        16
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/util/swipeController.ts#L1-L16",
+      "evidence": "300 ms release inertia, ease-out cubic timing"
+    },
+    "weba-shared": {
+      "repository": "weba",
+      "path": "src/hooks/animations/useViewTransition.ts",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/hooks/animations/useViewTransition.ts",
+      "evidence": "Web View Transition lifecycle and fallback"
+    },
+    "webk-motion": {
+      "repository": "webk",
+      "path": "src/config/transitions.ts",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "lines": [
+        9,
+        21
+      ],
+      "url": "https://github.com/morethanwords/tweb/blob/e37907d1a27e39f07743571e68fbf13aa803f7c7/src/config/transitions.ts#L9-L21",
+      "evidence": "300/250 ms forward/back and cubic B\u00e9zier curves"
+    },
+    "ios-theme-options": {
+      "repository": "ios",
+      "path": "submodules/TelegramUIPreferences/Sources/PresentationThemeSettings.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        660,
+        724
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUIPreferences/Sources/PresentationThemeSettings.swift#L660-L724",
+      "evidence": "Accent per theme, wallpaper, font size, system-triggered Night and reduced motion"
+    },
+    "android-sheet": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/BottomSheet.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/BottomSheet.java",
+      "evidence": "Platform sheet layout and drag lifecycle"
+    }
+  },
+  "units": {
+    "durationMs": "milliseconds for CSS",
+    "duration": "seconds for Motion tween",
+    "stiffness": "mass-normalized stiffness",
+    "damping": "mass-normalized damping"
+  },
+  "platforms": {
+    "ios": {
+      "navigationPush": {
+        "type": "spring",
+        "mass": 1,
+        "stiffness": 438.6491,
+        "damping": 41.8879,
+        "responseSeconds": 0.3,
+        "dampingRatio": 1
+      },
+      "navigationRelease": {
+        "type": "spring",
+        "mass": 1,
+        "stiffness": 438.6491,
+        "damping": 35.6047,
+        "responseSeconds": 0.3,
+        "dampingRatio": 0.85
+      },
+      "navigationTracking": {
+        "type": "spring",
+        "mass": 1,
+        "stiffness": 6168.5028,
+        "damping": 133.5177,
+        "responseSeconds": 0.08,
+        "dampingRatio": 0.85
+      },
+      "selection": {
+        "type": "spring",
+        "durationMs": 400,
+        "duration": 0.4,
+        "notes": "Native tab selection .spring(duration:0.4); exact UIKit default stiffness is not given by this call, use duration-based Motion spring only when matching this transition. Web adaptation uses bounce 0 for deterministic, non-overshooting layout movement.",
+        "bounce": 0
+      },
+      "layer": {
+        "type": "tween",
+        "durationMs": 650,
+        "duration": 0.65,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      },
+      "slide": {
+        "type": "tween",
+        "durationMs": 450,
+        "duration": 0.45,
+        "ease": [
+          0.25,
+          1,
+          0.5,
+          1
+        ]
+      },
+      "sheetEnter": {
+        "type": "spring",
+        "durationMs": 400,
+        "duration": 0.4,
+        "notes": "Duration-based source spring; damping not specified in enter call."
+      },
+      "sheetRelease": {
+        "durationMs": 350,
+        "nativeDamping": 124,
+        "notes": "Native customSpring value 124 and normalized velocity; not directly mapped to Motion stiffness."
+      },
+      "sheetDim": {
+        "type": "tween",
+        "durationMs": 300,
+        "duration": 0.3,
+        "ease": [
+          0.42,
+          0,
+          0.58,
+          1
+        ]
+      },
+      "interactiveGesture": {
+        "edgeWidth": 16,
+        "minimumMovement": 2,
+        "directionDominance": 2,
+        "earlyRejectMovement": 10,
+        "parallax": 0.3
+      },
+      "sources": [
+        "ios-spring",
+        "ios-tab-motion",
+        "ios-sheet-motion",
+        "ios-nav-transition",
+        "ios-gesture",
+        "ios-expansion",
+        "weba-motion"
+      ]
+    },
+    "android": {
+      "tabSpring": {
+        "type": "spring",
+        "mass": 1,
+        "stiffness": 250,
+        "dampingRatio": 0.25,
+        "damping": 7.9057,
+        "notes": "Converted from explicit AndroidX stiffness=250, dampingRatio=0.25."
+      },
+      "tabSelection": {
+        "type": "tween",
+        "durationMs": 380,
+        "duration": 0.38,
+        "ease": [
+          0.23,
+          1,
+          0.32,
+          1
+        ]
+      },
+      "switch": {
+        "type": "tween",
+        "durationMs": 200,
+        "duration": 0.2,
+        "ease": [
+          0.25,
+          0.1,
+          0.25,
+          1
+        ]
+      },
+      "slide": {
+        "type": "tween",
+        "durationMs": 350,
+        "duration": 0.35,
+        "ease": [
+          0.16,
+          1,
+          0.3,
+          1
+        ]
+      },
+      "layer": {
+        "type": "tween",
+        "durationMs": 300,
+        "duration": 0.3,
+        "ease": [
+          0.33,
+          1,
+          0.68,
+          1
+        ]
+      },
+      "sources": [
+        "android-tab-motion",
+        "android-switch-motion",
+        "android-curves",
+        "weba-motion",
+        "android-sheet"
+      ],
+      "sheetEnter": {
+        "type": "tween",
+        "durationMs": 400,
+        "duration": 0.4,
+        "ease": [
+          0.23,
+          1,
+          0.32,
+          1
+        ]
+      },
+      "sheetExit": {
+        "type": "tween",
+        "durationMs": 180,
+        "duration": 0.18,
+        "ease": [
+          0,
+          0,
+          0.58,
+          1
+        ]
+      }
+    }
+  },
+  "shared": {
+    "menu": {
+      "type": "tween",
+      "durationMs": 150,
+      "duration": 0.15,
+      "ease": [
+        0.2,
+        0,
+        0.2,
+        1
+      ]
+    },
+    "press": {
+      "type": "tween",
+      "durationMs": 150,
+      "duration": 0.15,
+      "ease": [
+        0.25,
+        0.1,
+        0.25,
+        1
+      ]
+    },
+    "select": {
+      "type": "tween",
+      "durationMs": 200,
+      "duration": 0.2,
+      "ease": [
+        0,
+        0,
+        0.58,
+        1
+      ]
+    },
+    "swipeRelease": {
+      "type": "tween",
+      "durationMs": 300,
+      "duration": 0.3,
+      "ease": [
+        0.33,
+        1,
+        0.68,
+        1
+      ]
+    },
+    "topStack": {
+      "type": "tween",
+      "durationMs": 450,
+      "duration": 0.45,
+      "ease": [
+        0.25,
+        1,
+        0.5,
+        1
+      ]
+    },
+    "maskGlideMs": 150,
+    "spinnerPeriodMs": 1000,
+    "skeletonPulseMs": 2000,
+    "skeletonDelayMs": 500,
+    "skeletonWaveMs": 2000,
+    "skeletonWaveEase": [
+      0.4,
+      0,
+      0.6,
+      1
+    ],
+    "iosShimmerMs": 1300,
+    "storyImageDefaultMs": 6000,
+    "webKForward": {
+      "type": "tween",
+      "durationMs": 300,
+      "duration": 0.3,
+      "ease": [
+        0.4,
+        0,
+        0.2,
+        1
+      ]
+    },
+    "webKBack": {
+      "type": "tween",
+      "durationMs": 250,
+      "duration": 0.25,
+      "ease": [
+        0.4,
+        0,
+        0.2,
+        1
+      ]
+    },
+    "sources": [
+      "weba-menu",
+      "weba-motion",
+      "weba-swipe",
+      "weba-spinner",
+      "weba-skeleton",
+      "ios-shimmer",
+      "weba-story",
+      "webk-motion"
+    ]
+  },
+  "reducedMotion": {
+    "respect": [
+      "prefers-reduced-motion",
+      "app reduced_motion preference"
+    ],
+    "durationMs": 0,
+    "motion": "Disable nonessential transitions, shared transforms, looping ornament and shimmer; retain progress status and instant state changes.",
+    "sources": [
+      "ios-theme-options",
+      "weba-motion"
+    ],
+    "notes": "Product accessibility adaptation. A static silhouette or text remains when decorative animation stops."
+  }
+}

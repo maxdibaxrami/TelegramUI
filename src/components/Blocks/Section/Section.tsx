@@ -5,7 +5,6 @@ import styles from './Section.module.css';
 
 import { classNames } from 'helpers/classNames';
 import { isPrimitiveReactNode } from 'helpers/react/node';
-import { usePlatform } from 'hooks/usePlatform';
 
 import { Divider } from 'components/Misc/Divider/Divider';
 import { SectionFooter } from './components/SectionFooter/SectionFooter';
@@ -36,8 +35,6 @@ export const Section = ({
   children,
   ...restProps
 }: SectionProps) => {
-  const platform = usePlatform();
-
   const headerWithWrapper = isPrimitiveReactNode(header) ? (
     <SectionHeader>{header}</SectionHeader>
   ) : (
@@ -50,15 +47,7 @@ export const Section = ({
   );
 
   return (
-    <section
-      className={classNames(
-        styles.wrapper,
-        platform === 'base' && styles['wrapper--base'],
-        platform === 'ios' && styles['wrapper--ios'],
-        className,
-      )}
-      {...restProps}
-    >
+    <section className={classNames(styles.wrapper, className)} {...restProps}>
       <div className={styles.bodyWithHeader}>
         {headerWithWrapper}
         <div className={styles.body}>

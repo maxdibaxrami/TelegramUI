@@ -1,21 +1,28 @@
-.wrapper--base .bodyWithHeader {
-  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+.wrapper {
+  min-inline-size: 0;
+}
+
+.bodyWithHeader {
+  background: transparent;
+}
+
+.body {
+  border-radius: var(--tg-native-section-radius);
   background: var(--tgui--section_bg_color);
+  overflow: hidden;
+  corner-shape: squircle;
 }
 
-.wrapper--ios .body {
-  border-radius: 12px;
-  background: var(--tgui--section_bg_color);
+.body > :first-child {
+  border-start-start-radius: var(--tg-native-section-radius);
+  border-start-end-radius: var(--tg-native-section-radius);
 }
 
-.wrapper--ios .body > :first-child {
-  border-radius: 12px 12px 0 0;
+.body > :last-child {
+  border-end-start-radius: var(--tg-native-section-radius);
+  border-end-end-radius: var(--tg-native-section-radius);
 }
 
-.wrapper--ios .body > :last-child {
-  border-radius: 0 0 12px 12px;
-}
-
-.wrapper--ios .body > :only-child {
-  border-radius: 12px;
+.divider {
+  margin-inline: var(--tg-native-list-inset);
 }

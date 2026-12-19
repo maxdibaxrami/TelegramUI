@@ -7,6 +7,9 @@ import { classNames } from 'helpers/classNames';
 import { hasReactNode } from 'helpers/react/node';
 import { usePlatform } from 'hooks/usePlatform';
 
+import { motion } from 'motion/react';
+import { nativeMotion } from 'styles/nativeMotion';
+
 import { Tappable } from 'components/Service/Tappable/Tappable';
 import { Caption } from 'components/Typography/Caption/Caption';
 
@@ -29,7 +32,7 @@ export interface TabbarItemProps extends AllHTMLAttributes<HTMLElement> {
  * The component adapts its styling based on the platform, providing a consistent look and feel across different devices.
  */
 export const TabbarItem = ({
-  selected,
+  selected = false,
   Component = 'button',
   type,
   text,
@@ -44,14 +47,27 @@ export const TabbarItem = ({
       Component={Component}
       type={Component === 'button' ? type || 'button' : undefined}
       interactiveAnimation="opacity"
+      aria-pressed={Component === 'button' ? selected : undefined}
       className={classNames(
         styles.wrapper,
-        platform === 'ios' && styles['wrapper--ios'],
         selected && styles['wrapper--selected'],
         className,
       )}
       {...restProps}
     >
+      {selected && (
+        <motion.span
+          aria-hidden="true"
+          className={styles.lens}
+          layoutId="tab-selection"
+          transition={
+            platform === 'ios'
+              ? nativeMotion.ios.selection
+              : nativeMotion.android.selection
+          }
+          initial={false}
+        />
+      )}
       {hasReactNode(children) && <div className={styles.icon}>{children}</div>}
       {hasReactNode(text) && (
         <Caption

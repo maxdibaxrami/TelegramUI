@@ -1,0 +1,1980 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-19",
+  "provenance": "Source facts and independently mapped web roles. All source references point to pinned revisions. No native assets or implementation code are included.",
+  "repositories": {
+    "ios": {
+      "repository": "TelegramMessenger/Telegram-iOS",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "license": "GPL-2.0-or-later",
+      "role": "Primary native visual reference"
+    },
+    "android": {
+      "repository": "TelegramMessenger/Telegram-Android",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "license": "GPL-2.0-or-later",
+      "role": "Native Android reference"
+    },
+    "weba": {
+      "repository": "Ajaxy/telegram-tt",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "license": "GPL-3.0",
+      "role": "Primary browser implementation reference"
+    },
+    "webk": {
+      "repository": "morethanwords/tweb",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "license": "GPL-3.0",
+      "role": "Secondary browser reference"
+    },
+    "desktop": {
+      "repository": "telegramdesktop/tdesktop",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "license": "GPL-3.0",
+      "role": "Desktop density and palette reference"
+    }
+  },
+  "sources": {
+    "ios-day": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        55,
+        502
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift#L55-L502",
+      "evidence": "Day Classic accent, navigation, tab, search, list and switch colors"
+    },
+    "ios-night": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        342,
+        450
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift#L342-L450",
+      "evidence": "Night neutral palette and dark switch"
+    },
+    "ios-day-overlays": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        1020,
+        1057
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift#L1020-L1057",
+      "evidence": "Light action sheet and context-menu colors"
+    },
+    "ios-night-overlays": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        747,
+        785
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift#L747-L785",
+      "evidence": "Dark action sheet and context-menu colors"
+    },
+    "ios-tinted": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDarkTintedPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        521,
+        545
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDarkTintedPresentationTheme.swift#L521-L545",
+      "evidence": "Tinted night accent and multiplicative HSV palette"
+    },
+    "ios-theme-options": {
+      "repository": "ios",
+      "path": "submodules/TelegramUIPreferences/Sources/PresentationThemeSettings.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        660,
+        724
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUIPreferences/Sources/PresentationThemeSettings.swift#L660-L724",
+      "evidence": "Accent per theme, wallpaper, font size, system-triggered Night and reduced motion"
+    },
+    "ios-font": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/Font.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        291,
+        316
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/Font.swift#L291-L316",
+      "evidence": "UIFont system family and regular, medium, semibold, bold weights"
+    },
+    "ios-profile": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/PeerInfo/ProfileScreen/Sources/ProfileHeaderView.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        396,
+        406
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/PeerInfo/ProfileScreen/Sources/ProfileHeaderView.swift#L396-L406",
+      "evidence": "Profile name 28 pt semibold, status 17 pt regular"
+    },
+    "ios-profile-layout": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/PeerInfo/ProfileModel/Sources/ProfileHeaderLayout.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        70,
+        91
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/PeerInfo/ProfileModel/Sources/ProfileHeaderLayout.swift#L70-L91",
+      "evidence": "Profile header avatar metric 120 pt"
+    },
+    "ios-row": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/ListActionItemComponent/Sources/ListActionItemComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        674,
+        750
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/ListActionItemComponent/Sources/ListActionItemComponent.swift#L674-L750",
+      "evidence": "16 pt inside inset, glass rows at least 52 pt, text-driven height"
+    },
+    "ios-section": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/ListSectionComponent/Sources/ListSectionComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        203,
+        285
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/ListSectionComponent/Sources/ListSectionComponent.swift#L203-L285",
+      "evidence": "Glass section corner 26 pt, grouped 11 pt, separator pixel, inset 16 pt"
+    },
+    "ios-tab": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarLayout/Sources/TabBarItemsLayout.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        12,
+        19
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarLayout/Sources/TabBarItemsLayout.swift#L12-L19",
+      "evidence": "Floating bar item length 56 pt and 4 pt inset"
+    },
+    "ios-tab-system": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarLayout/Sources/TabBarItemsLayout.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        84,
+        114
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarLayout/Sources/TabBarItemsLayout.swift#L84-L114",
+      "evidence": "System bar 62 pt, system item thickness 54 pt, adaptive allocation"
+    },
+    "ios-tab-content": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        322,
+        335
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift#L322-L335",
+      "evidence": "Monochrome icons in glass; badge text at 12 pt medium"
+    },
+    "ios-tab-label": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        1540,
+        1557
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift#L1540-L1557",
+      "evidence": "10 pt medium label and semibold selected label"
+    },
+    "ios-tab-motion": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        728,
+        803
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift#L728-L803",
+      "evidence": "Selection updates use 0.4-second springs"
+    },
+    "ios-tab-a11y": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        15,
+        37
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/TabBarComponent/Sources/TabBarComponent.swift#L15-L37",
+      "evidence": "Accessible tab visibility and selected-item state"
+    },
+    "ios-nav": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/NavigationBarComponent/Sources/NavigationBarComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        810,
+        865
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/NavigationBarComponent/Sources/NavigationBarComponent.swift#L810-L865",
+      "evidence": "44 pt controls and circular capsule radius 22 pt"
+    },
+    "ios-glass": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/GlassBackgroundComponent/Sources/LegacyGlassView.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        146,
+        180
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/GlassBackgroundComponent/Sources/LegacyGlassView.swift#L146-L180",
+      "evidence": "Compatibility blur paths use 2 or 6 point native filter radii; different from web material"
+    },
+    "ios-sheet": {
+      "repository": "ios",
+      "path": "submodules/Components/SheetComponent/Sources/SheetComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        430,
+        452
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Components/SheetComponent/Sources/SheetComponent.swift#L430-L452",
+      "evidence": "Centered/mobile sheet shape uses 12/38 pt corners"
+    },
+    "ios-sheet-motion": {
+      "repository": "ios",
+      "path": "submodules/Components/SheetComponent/Sources/SheetComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        337,
+        405
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Components/SheetComponent/Sources/SheetComponent.swift#L337-L405",
+      "evidence": "0.4-second enter spring, 0.3-second dim, 0.35-second custom release spring"
+    },
+    "ios-menu-action": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/ContextControllerImpl/Sources/ContextActionNode.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        44,
+        89
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/ContextControllerImpl/Sources/ContextActionNode.swift#L44-L89",
+      "evidence": "List-sized title, secondary text sized 14/17 of list scale"
+    },
+    "ios-chat": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        589,
+        675
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDayPresentationTheme.swift#L589-L675",
+      "evidence": "Incoming message theme, links, reactions and selection palettes"
+    },
+    "ios-reactions": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/Chat/ChatMessageReactionsFooterContentNode/Sources/ChatMessageReactionsFooterContentNode.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/Chat/ChatMessageReactionsFooterContentNode/Sources/ChatMessageReactionsFooterContentNode.swift",
+      "evidence": "Native message reaction footer presentation"
+    },
+    "ios-stories": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/Stories/StoryContainerScreen/Sources/MediaNavigationStripComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        187,
+        268
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/Stories/StoryContainerScreen/Sources/MediaNavigationStripComponent.swift#L187-L268",
+      "evidence": "Segmented media progress strips"
+    },
+    "ios-viewer": {
+      "repository": "ios",
+      "path": "submodules/GalleryUI/Sources/GalleryController.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/GalleryUI/Sources/GalleryController.swift",
+      "evidence": "Full-bleed viewer and context controls"
+    },
+    "ios-stars": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/Stars/StarsPurchaseScreen/Sources/StarsPurchaseScreen.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        845,
+        865
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/Stars/StarsPurchaseScreen/Sources/StarsPurchaseScreen.swift#L845-L865",
+      "evidence": "Purchase title 28 pt bold and 14 pt descriptive text"
+    },
+    "ios-gifts": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/Gifts/GiftOptionsScreen/Sources/GiftOptionsScreen.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/Gifts/GiftOptionsScreen/Sources/GiftOptionsScreen.swift",
+      "evidence": "Gift options presented in a dedicated selection screen"
+    },
+    "ios-shimmer": {
+      "repository": "ios",
+      "path": "submodules/ShimmerEffect/Sources/ShimmerEffect.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        158,
+        168
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/ShimmerEffect/Sources/ShimmerEffect.swift#L158-L168",
+      "evidence": "1.3-second default shimmer duration"
+    },
+    "ios-spring": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/NavigationTransitionSpring.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        17,
+        43
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/NavigationTransitionSpring.swift#L17-L43",
+      "evidence": "Response, damping ratio, spring mass, stiffness and damping conversion"
+    },
+    "ios-gesture": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/InteractiveTransitionGestureRecognizer.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        139,
+        201
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/InteractiveTransitionGestureRecognizer.swift#L139-L201",
+      "evidence": "16 pt edge width, 2 pt movement and 2:1 directional threshold"
+    },
+    "ios-nav-transition": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/NavigationTransitionCoordinator.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        337,
+        354
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/NavigationTransitionCoordinator.swift#L337-L354",
+      "evidence": "Navigation offset and 0.3 parallax factor"
+    },
+    "ios-expansion": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/NavigationExpansionTransition/Sources/ExpansionChoreography.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/NavigationExpansionTransition/Sources/ExpansionChoreography.swift",
+      "evidence": "Shared-origin expansion choreography"
+    },
+    "ios-switch": {
+      "repository": "ios",
+      "path": "submodules/Display/Source/SwitchNode.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/Display/Source/SwitchNode.swift",
+      "evidence": "Uses UIKit switch controls; intrinsic size depends on OS"
+    },
+    "android-colors": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        12,
+        136
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java#L12-L136",
+      "evidence": "Current default blue, black, light surfaces, selection, switch, destructive and separators"
+    },
+    "android-glass": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        913,
+        919
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ThemeColors.java#L913-L919",
+      "evidence": "Current Android glass target, selection and icon colors"
+    },
+    "android-night": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/assets/night.attheme",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        1,
+        530
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/assets/night.attheme#L1-L530",
+      "evidence": "Night theme signed ARGB values including current glass surfaces"
+    },
+    "android-day": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/assets/day.attheme",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        44,
+        297
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/assets/day.attheme#L44-L297",
+      "evidence": "Day built-in alternate ARGB palette"
+    },
+    "android-tinted": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/assets/darkblue.attheme",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        1,
+        509
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/assets/darkblue.attheme#L1-L509",
+      "evidence": "Tinted dark alternate theme"
+    },
+    "android-tabs": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        294,
+        296
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java#L294-L296",
+      "evidence": "56 dp tab capsule, 8 dp outer margin"
+    },
+    "android-tab-layout": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        57,
+        105
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java#L57-L105",
+      "evidence": "Adaptive text 12/10 dp, item pads 16/8/4 dp and 320 dp minimum cap"
+    },
+    "android-tab-motion": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        369,
+        450
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java#L369-L450",
+      "evidence": "250 stiffness, damping ratio 0.25, 380 ms quint easing plus AndroidX springs"
+    },
+    "android-tab-view": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/glass/GlassTabView.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        80,
+        103
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/glass/GlassTabView.java#L80-L103",
+      "evidence": "12 dp bold labels, animated icon layout 44 dp, counter 10 dp"
+    },
+    "android-tab-colors": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/glass/GlassTabView.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        233,
+        287
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/glass/GlassTabView.java#L233-L287",
+      "evidence": "Selected bold weight and glass theme color bindings"
+    },
+    "android-tab-container": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/MainTabsActivity.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        371,
+        436
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/MainTabsActivity.java#L371-L436",
+      "evidence": "Current floating pill width constraint and round radius"
+    },
+    "android-toolbar": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        2112,
+        2124
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java#L2112-L2124",
+      "evidence": "56 dp portrait action bar, 48 dp landscape, tablet 58 dp"
+    },
+    "android-row": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Cells/TextCell.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        66,
+        127
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Cells/TextCell.java#L66-L127",
+      "evidence": "50 dp standard row, 16 sp title/value and 13 sp subtitle"
+    },
+    "android-switch": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        385,
+        502
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java#L385-L502",
+      "evidence": "31×14 dp track, 20 dp outer thumb, 16 dp inner thumb, 17 dp travel"
+    },
+    "android-switch-motion": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        241,
+        256
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/Switch.java#L241-L256",
+      "evidence": "200 ms switch and icon animation"
+    },
+    "android-curves": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/CubicBezierInterpolator.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        11,
+        16
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/CubicBezierInterpolator.java#L11-L16",
+      "evidence": "Bezier curves including quint out and back"
+    },
+    "android-material": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Components/blur3/LiquidGlassEffect.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        16,
+        118
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Components/blur3/LiquidGlassEffect.java#L16-L118",
+      "evidence": "RenderNode native glass and rounded shape processing"
+    },
+    "android-popup": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java",
+      "evidence": "Android anchored action popup"
+    },
+    "android-sheet": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/BottomSheet.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/BottomSheet.java",
+      "evidence": "Platform sheet layout and drag lifecycle"
+    },
+    "android-profile": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java",
+      "evidence": "Platform profile and peer settings layouts"
+    },
+    "android-story": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java",
+      "evidence": "Android story presentation and gesture coordination"
+    },
+    "android-gift": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/Stars/StarGiftSheet.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": null,
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/Stars/StarGiftSheet.java",
+      "evidence": "Star gift presentation interface"
+    },
+    "weba-palette": {
+      "repository": "weba",
+      "path": "src/styles/themes.json",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        81
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/themes.json#L1-L81",
+      "evidence": "Light/dark web semantic palette (array order light then dark)"
+    },
+    "weba-variables": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        267,
+        332
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L267-L332",
+      "evidence": "Stars and gift rarities, radii, shadows, glass, semantic layout widths"
+    },
+    "weba-glass": {
+      "repository": "weba",
+      "path": "src/styles/_mixins.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        257,
+        281
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_mixins.scss#L257-L281",
+      "evidence": "Glass light edges and blur(1.25rem) saturate(180%)"
+    },
+    "weba-font": {
+      "repository": "weba",
+      "path": "src/styles/index.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        16,
+        88
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/index.scss#L16-L88",
+      "evidence": "Roboto/system family, 16 px base, 1.5 line height, weight switch and Persian fallback"
+    },
+    "weba-spacing": {
+      "repository": "weba",
+      "path": "src/styles/_spacing.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        3,
+        30
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_spacing.scss#L3-L30",
+      "evidence": "0/4/8/16/24/32/48 spacing ladder at 16 px root"
+    },
+    "weba-motion": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        397,
+        425
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L397-L425",
+      "evidence": "Slide and layer timing tokens, iOS and Android overrides"
+    },
+    "weba-glass-fallback": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        429,
+        456
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L429-L456",
+      "evidence": "Dark tint and opaque fallback on disabled or unsupported glass"
+    },
+    "weba-layout": {
+      "repository": "weba",
+      "path": "src/components/main/Main.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        20,
+        35
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/main/Main.scss#L20-L35",
+      "evidence": "600, 926, 1276 responsive boundaries and pane arrangement"
+    },
+    "weba-layout-wide": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        460,
+        472
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L460-L472",
+      "evidence": "1276/1921 desktop content widths and <=600 mobile width"
+    },
+    "weba-buttons": {
+      "repository": "weba",
+      "path": "src/components/ui/Button.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        40,
+        50
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Button.scss#L40-L50",
+      "evidence": "48 px standard action height, 8 px padding"
+    },
+    "weba-button-small": {
+      "repository": "weba",
+      "path": "src/components/ui/Button.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        274,
+        324
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Button.scss#L274-L324",
+      "evidence": "40/36/28 px button sizes and 14 px compact text"
+    },
+    "weba-rows": {
+      "repository": "weba",
+      "path": "src/components/ui/ListItem.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        48,
+        119
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/ListItem.scss#L48-L119",
+      "evidence": "52 px minimum row, 16 px inset and 20 px line-height"
+    },
+    "weba-menu": {
+      "repository": "weba",
+      "path": "src/components/ui/Menu.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        40,
+        55
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Menu.scss#L40-L55",
+      "evidence": "216 px menu minimum, 8 px padding, 150 ms opacity/scale"
+    },
+    "weba-menu-row": {
+      "repository": "weba",
+      "path": "src/components/ui/MenuItem.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        14,
+        35
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/MenuItem.scss#L14-L35",
+      "evidence": "12×16 px item padding and 24 px line height"
+    },
+    "weba-modal": {
+      "repository": "weba",
+      "path": "src/components/ui/Modal.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        20,
+        55
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Modal.scss#L20-L55",
+      "evidence": "Dialog max widths and viewport limits"
+    },
+    "weba-modal-a11y": {
+      "repository": "weba",
+      "path": "src/components/ui/Modal.tsx",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Modal.tsx",
+      "evidence": "Open-modal focus trap and aria-modal"
+    },
+    "weba-switch": {
+      "repository": "weba",
+      "path": "src/components/ui/Switcher.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        43,
+        81
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Switcher.scss#L43-L81",
+      "evidence": "14 px track, 18 px thumb and 150/200 ms transitions"
+    },
+    "weba-news": {
+      "repository": "weba",
+      "path": "src/components/left/news/NewsFeedPost.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        93
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/left/news/NewsFeedPost.module.scss#L1-L93",
+      "evidence": "Content row gutter, divider, title/meta and text sizes; latest focus and nested-control hover treatment"
+    },
+    "weba-news-expanded": {
+      "repository": "weba",
+      "path": "src/components/left/news/NewsFeedPost.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        265,
+        350
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/left/news/NewsFeedPost.module.scss#L265-L350",
+      "evidence": "Expanded content layout and sticky avatar"
+    },
+    "weba-profile": {
+      "repository": "weba",
+      "path": "src/components/common/profile/ProfileInfo.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        17
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/common/profile/ProfileInfo.scss#L1-L17",
+      "evidence": "20 px profile title with 22 px line-height"
+    },
+    "weba-message": {
+      "repository": "weba",
+      "path": "src/components/middle/message/Message.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/middle/message/Message.scss",
+      "evidence": "Message widths, wrapping and media content layouts"
+    },
+    "weba-reaction": {
+      "repository": "weba",
+      "path": "src/components/middle/message/reactions/ReactionButton.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        13,
+        24
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/middle/message/reactions/ReactionButton.module.scss#L13-L24",
+      "evidence": "30 px reaction pill, 28 px line-height"
+    },
+    "weba-reaction-animated": {
+      "repository": "weba",
+      "path": "src/components/common/reactions/ReactionAnimatedEmoji.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/common/reactions/ReactionAnimatedEmoji.module.scss",
+      "evidence": "Animation container sizing"
+    },
+    "weba-story-ring": {
+      "repository": "weba",
+      "path": "src/components/common/AvatarStoryCircle.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/common/AvatarStoryCircle.module.scss",
+      "evidence": "Story ring overlay and circular treatment"
+    },
+    "weba-story": {
+      "repository": "weba",
+      "path": "src/components/story/StoryProgress.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        36
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/story/StoryProgress.module.scss#L1-L36",
+      "evidence": "6-second default image progress, 2 px radius"
+    },
+    "weba-viewer": {
+      "repository": "weba",
+      "path": "src/components/mediaViewer/MediaViewer.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        10,
+        20
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/mediaViewer/MediaViewer.scss#L10-L20",
+      "evidence": "Full-screen media surface"
+    },
+    "weba-gift": {
+      "repository": "weba",
+      "path": "src/components/modals/gift/GiftItem.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        12,
+        33
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/modals/gift/GiftItem.module.scss#L12-L33",
+      "evidence": "10 px gift tile radius and padding, 150 ms opacity"
+    },
+    "weba-stars": {
+      "repository": "weba",
+      "path": "src/components/modals/stars/StarsBalanceModal.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        49,
+        85
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/modals/stars/StarsBalanceModal.module.scss#L49-L85",
+      "evidence": "24 px balance text, bounded modal height"
+    },
+    "weba-payment": {
+      "repository": "weba",
+      "path": "src/components/payment/PaymentModal.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        31
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/payment/PaymentModal.scss#L1-L31",
+      "evidence": "Payment modal viewport constraints"
+    },
+    "weba-skeleton": {
+      "repository": "weba",
+      "path": "src/components/ui/placeholder/Skeleton.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        7,
+        69
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/placeholder/Skeleton.scss#L7-L69",
+      "evidence": "2-second pulse/wave, 0.5-second pulse delay, radius tokens"
+    },
+    "weba-spinner": {
+      "repository": "weba",
+      "path": "src/components/ui/Spinner.module.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        75,
+        83
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/ui/Spinner.module.scss#L75-L83",
+      "evidence": "1-second spinner period"
+    },
+    "weba-swipe": {
+      "repository": "weba",
+      "path": "src/util/swipeController.ts",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        1,
+        16
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/util/swipeController.ts#L1-L16",
+      "evidence": "300 ms release inertia, ease-out cubic timing"
+    },
+    "weba-shared": {
+      "repository": "weba",
+      "path": "src/hooks/animations/useViewTransition.ts",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/hooks/animations/useViewTransition.ts",
+      "evidence": "Web View Transition lifecycle and fallback"
+    },
+    "weba-a11y": {
+      "repository": "weba",
+      "path": "src/components/left/news/NewsFeedPost.tsx",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": null,
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/components/left/news/NewsFeedPost.tsx",
+      "evidence": "Keyboard/navigation semantics and nested controls"
+    },
+    "webk-variables": {
+      "repository": "webk",
+      "path": "src/scss/variables.scss",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "lines": [
+        1,
+        12
+      ],
+      "url": "https://github.com/morethanwords/tweb/blob/e37907d1a27e39f07743571e68fbf13aa803f7c7/src/scss/variables.scss#L1-L12",
+      "evidence": "12/16/24 radius, 0.08 hover alpha and 600/1680 breakpoints"
+    },
+    "webk-theme": {
+      "repository": "webk",
+      "path": "src/scss/partials/_themes.scss",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "lines": [
+        4,
+        10
+      ],
+      "url": "https://github.com/morethanwords/tweb/blob/e37907d1a27e39f07743571e68fbf13aa803f7c7/src/scss/partials/_themes.scss#L4-L10",
+      "evidence": "Theme preview tile and bubble sizes"
+    },
+    "webk-motion": {
+      "repository": "webk",
+      "path": "src/config/transitions.ts",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "lines": [
+        9,
+        21
+      ],
+      "url": "https://github.com/morethanwords/tweb/blob/e37907d1a27e39f07743571e68fbf13aa803f7c7/src/config/transitions.ts#L9-L21",
+      "evidence": "300/250 ms forward/back and cubic Bézier curves"
+    },
+    "webk-profile": {
+      "repository": "webk",
+      "path": "src/scss/partials/_profile.scss",
+      "commit": "e37907d1a27e39f07743571e68fbf13aa803f7c7",
+      "lines": null,
+      "url": "https://github.com/morethanwords/tweb/blob/e37907d1a27e39f07743571e68fbf13aa803f7c7/src/scss/partials/_profile.scss",
+      "evidence": "Secondary responsive profile reference"
+    },
+    "desktop-day": {
+      "repository": "desktop",
+      "path": "Telegram/Resources/day-blue.tdesktop-theme",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "lines": null,
+      "url": "https://github.com/telegramdesktop/tdesktop/blob/00e0d90e6e80591aa371cc667f3fe1f580e6374e/Telegram/Resources/day-blue.tdesktop-theme",
+      "evidence": "ZIP member colors.tdesktop-theme lines 24–46: day palette"
+    },
+    "desktop-night": {
+      "repository": "desktop",
+      "path": "Telegram/Resources/night.tdesktop-theme",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "lines": null,
+      "url": "https://github.com/telegramdesktop/tdesktop/blob/00e0d90e6e80591aa371cc667f3fe1f580e6374e/Telegram/Resources/night.tdesktop-theme",
+      "evidence": "ZIP member colors.tdesktop-theme lines 1–23: night palette"
+    },
+    "desktop-controls": {
+      "repository": "desktop",
+      "path": "Telegram/SourceFiles/boxes/boxes.style",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "lines": [
+        189,
+        213
+      ],
+      "url": "https://github.com/telegramdesktop/tdesktop/blob/00e0d90e6e80591aa371cc667f3fe1f580e6374e/Telegram/SourceFiles/boxes/boxes.style#L189-L213",
+      "evidence": "Desktop control height and corner metrics"
+    },
+    "desktop-story": {
+      "repository": "desktop",
+      "path": "Telegram/SourceFiles/media/stories/media_stories.style",
+      "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
+      "lines": [
+        53,
+        75
+      ],
+      "url": "https://github.com/telegramdesktop/tdesktop/blob/00e0d90e6e80591aa371cc667f3fe1f580e6374e/Telegram/SourceFiles/media/stories/media_stories.style#L53-L75",
+      "evidence": "Stealth story modal 42px button height and 10px padding"
+    },
+    "ios-night-chat": {
+      "repository": "ios",
+      "path": "submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        524,
+        599
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramPresentationData/Sources/DefaultDarkPresentationTheme.swift#L524-L599",
+      "evidence": "90% incoming fill, blue outgoing gradient and neutral reaction colors"
+    },
+    "ios-system-switch": {
+      "repository": "ios",
+      "path": "submodules/TelegramUI/Components/SwitchComponent/Sources/SwitchComponent.swift",
+      "commit": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+      "lines": [
+        40,
+        67
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS/blob/4334a025cfdfcbf10ed5d98d5f07914797e7c19f/submodules/TelegramUI/Components/SwitchComponent/Sources/SwitchComponent.swift#L40-L67",
+      "evidence": "UIKit switch is measured by sizeToFit; CSS approximation is independently chosen"
+    },
+    "android-dark-fallback": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/ActionBar/Theme.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        3500,
+        3507
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/Theme.java#L3500-L3507",
+      "evidence": "Glass tab defaults fall back to send button and primary text colors"
+    },
+    "android-selection-fill": {
+      "repository": "android",
+      "path": "TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java",
+      "commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+      "lines": [
+        294,
+        305
+      ],
+      "url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/TMessagesProj/src/main/java/org/telegram/ui/MainTabsLayout.java#L294-L305",
+      "evidence": "Selected glass lens applies 9% opacity to selected color"
+    },
+    "weba-ring-color": {
+      "repository": "weba",
+      "path": "src/styles/_variables.scss",
+      "commit": "ebbfd41d2f0836ab7667e011b20dcf4677ccf523",
+      "lines": [
+        245,
+        248
+      ],
+      "url": "https://github.com/Ajaxy/telegram-tt/blob/ebbfd41d2f0836ab7667e011b20dcf4677ccf523/src/styles/_variables.scss#L245-L248",
+      "evidence": "Unread and close-friend story gradients"
+    }
+  },
+  "platforms": {
+    "ios": {
+      "themes": {
+        "light": {
+          "values": {
+            "canvas": "#efeff4",
+            "surface": "#ffffff",
+            "text": "#000000",
+            "secondary-text": "#8e8e93",
+            "section-text": "#6d6d72",
+            "placeholder": "#c8c8ce",
+            "accent": "#0088ff",
+            "on-accent": "#ffffff",
+            "link": "#0088ff",
+            "danger": "#ff3b30",
+            "success": "#26972c",
+            "warning": "#ff9500",
+            "separator": "#c8c7cc",
+            "outline": "#e4e4e6",
+            "pressed": "#e5e5ea",
+            "input": "#0000000f",
+            "nav": "#f7f7f7",
+            "glass-target": "#ffffff",
+            "menu": "#f9f9f9c7",
+            "scrim": "#00000066",
+            "switch-off": "#e9e9ea",
+            "switch-on": "#35c759",
+            "switch-thumb": "#ffffff",
+            "tab-inactive": "#000000",
+            "tab-active": "#0088ff",
+            "chip": "#0088ff1a",
+            "badge": "#ff3b30",
+            "badge-text": "#ffffff",
+            "skeleton": "#e5e5ea",
+            "media": "#000000",
+            "outgoing": "#e1ffc7",
+            "incoming": "#ffffff",
+            "link-text": "#006dcc",
+            "muted-text": "#6d6d70",
+            "caption-text": "#6c6c71",
+            "danger-text": "#ce2f27",
+            "success-text": "#1f7d25",
+            "warning-text": "#9f5d00",
+            "button-fill": "#0076de"
+          },
+          "sources": [
+            "ios-day",
+            "ios-day-overlays",
+            "ios-tab-content",
+            "ios-chat",
+            "weba-palette",
+            "weba-variables"
+          ],
+          "derived": [
+            "link-text",
+            "muted-text",
+            "caption-text",
+            "danger-text",
+            "success-text",
+            "warning-text",
+            "button-fill"
+          ],
+          "notes": "Unlisted values are direct representations or semantic aliases of source colors. Derived text/fill values move toward black or white in 1% steps to reach WCAG 4.5:1 on default canvas, surface, navigation and glass bases for foreground roles, and against on-accent for the button fill; raw source colors remain available."
+        },
+        "dark": {
+          "values": {
+            "canvas": "#000000",
+            "surface": "#1c1c1d",
+            "text": "#ffffff",
+            "secondary-text": "#98989e",
+            "section-text": "#8d8e93",
+            "placeholder": "#4d4d4d",
+            "accent": "#ffffff",
+            "on-accent": "#000000",
+            "link": "#ffffff",
+            "danger": "#eb5545",
+            "success": "#30cf30",
+            "warning": "#cd7800",
+            "separator": "#5454588c",
+            "outline": "#5454588c",
+            "pressed": "#313135",
+            "input": "#ffffff1a",
+            "nav": "#1d1d1d",
+            "glass-target": "#1c1c1d",
+            "menu": "#252525c7",
+            "scrim": "#00000080",
+            "switch-off": "#39393d",
+            "switch-on": "#67ce67",
+            "switch-thumb": "#121212",
+            "tab-inactive": "#ffffff",
+            "tab-active": "#ffffff",
+            "chip": "#ffffff1a",
+            "badge": "#ffffff",
+            "badge-text": "#000000",
+            "skeleton": "#313135",
+            "media": "#000000",
+            "outgoing": "#0088ff",
+            "incoming": "#1d1d1de6",
+            "link-text": "#ffffff",
+            "muted-text": "#98989e",
+            "caption-text": "#8d8e93",
+            "danger-text": "#eb5545",
+            "success-text": "#30cf30",
+            "warning-text": "#cd7800",
+            "button-fill": "#ffffff"
+          },
+          "sources": [
+            "ios-night",
+            "ios-night-overlays",
+            "ios-tab-content",
+            "weba-palette",
+            "ios-night-chat"
+          ],
+          "derived": [
+            "link-text",
+            "muted-text",
+            "caption-text",
+            "danger-text",
+            "success-text",
+            "warning-text",
+            "button-fill"
+          ],
+          "notes": "Unlisted values are direct representations or semantic aliases of source colors. Derived text/fill values move toward black or white in 1% steps to reach WCAG 4.5:1 on default canvas, surface, navigation and glass bases for foreground roles, and against on-accent for the button fill; raw source colors remain available. Night outgoing is the trailing endpoint of a 61BCF9→0088FF gradient; incoming retains source 90% alpha."
+        }
+      },
+      "dimensions": {
+        "values": {
+          "navHeight": 44,
+          "navHit": 44,
+          "navRadius": 22,
+          "tabHeight": 62,
+          "tabItemHeight": 54,
+          "tabInset": 4,
+          "tabOuterMargin": 8,
+          "tabMaxWidth": 500,
+          "tabIconSize": 24,
+          "tabLabelSize": 10,
+          "listMinHeight": 52,
+          "listInset": 16,
+          "listGap": 16,
+          "sectionRadius": 26,
+          "cardRadius": 26,
+          "sheetRadius": 38,
+          "menuRadius": 16,
+          "buttonHeightSmall": 36,
+          "buttonHeightMedium": 44,
+          "buttonHeightLarge": 48,
+          "buttonRadius": 22,
+          "inputRadius": 12,
+          "inputHeight": 48,
+          "switchWidth": 51,
+          "switchHeight": 31,
+          "switchTrackWidth": 51,
+          "switchTrackHeight": 31,
+          "switchThumb": 27,
+          "switchThumbOuter": 27,
+          "switchTravel": 20,
+          "switchThumbStart": 2,
+          "profileAvatar": 120,
+          "hairline": 0.5,
+          "tabSelectionRadius": 27,
+          "tabSelectionTint": 0.1
+        },
+        "sources": [
+          "ios-tab",
+          "ios-tab-system",
+          "ios-tab-label",
+          "ios-nav",
+          "ios-row",
+          "ios-section",
+          "ios-sheet",
+          "ios-profile-layout",
+          "ios-switch",
+          "weba-variables",
+          "weba-buttons",
+          "ios-system-switch"
+        ],
+        "notes": "Native bar, row, section, sheet and profile geometry; web button, input, 24px icon, 8px safe-area margin, 51×31 switch approximation (UIKit intrinsic measurement varies) and tab selection are documented adaptations."
+      },
+      "typography": {
+        "values": {
+          "family": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "familyRtl": "\"Vazirmatn\", system-ui, -apple-system, Tahoma, sans-serif",
+          "weightRegular": 400,
+          "weightMedium": 500,
+          "weightSemibold": 600,
+          "weightBold": 700,
+          "profileTitle": [
+            28,
+            34
+          ],
+          "sectionTitle": [
+            20,
+            25
+          ],
+          "navigationTitle": [
+            17,
+            22
+          ],
+          "body": [
+            17,
+            22
+          ],
+          "bodySecondary": [
+            15,
+            20
+          ],
+          "caption": [
+            13,
+            17
+          ],
+          "tiny": [
+            11,
+            14
+          ],
+          "tab": [
+            10,
+            13
+          ],
+          "titleLarge": [
+            28,
+            34
+          ],
+          "title1": [
+            28,
+            34
+          ],
+          "title2": [
+            24,
+            30
+          ],
+          "title3": [
+            20,
+            25
+          ],
+          "headline": [
+            17,
+            22
+          ],
+          "subheadline1": [
+            16,
+            21
+          ],
+          "subheadline2": [
+            15,
+            20
+          ],
+          "caption1": [
+            13,
+            17
+          ],
+          "caption2": [
+            11,
+            14
+          ]
+        },
+        "sources": [
+          "ios-font",
+          "ios-profile",
+          "ios-tab-label",
+          "ios-menu-action",
+          "weba-font",
+          "weba-profile",
+          "ios-stars"
+        ],
+        "notes": "System fonts, 28pt profile, 17pt status/body and 10pt tab source; role line boxes and intermediate title sizes are web translations of native point sizes. No Apple font files bundled."
+      }
+    },
+    "android": {
+      "themes": {
+        "light": {
+          "values": {
+            "canvas": "#f1f1f3",
+            "surface": "#ffffff",
+            "text": "#1a1d21",
+            "secondary-text": "#808384",
+            "section-text": "#6d6d72",
+            "placeholder": "#a8a8a8",
+            "accent": "#229af0",
+            "on-accent": "#ffffff",
+            "link": "#298acf",
+            "danger": "#cc2929",
+            "success": "#26972c",
+            "warning": "#bf7600",
+            "separator": "#d9d9d9",
+            "outline": "#dbdbdb",
+            "pressed": "#0000101d",
+            "input": "#f5f5f5",
+            "nav": "#ffffff",
+            "glass-target": "#ffffff",
+            "menu": "#ffffff",
+            "scrim": "#00000066",
+            "switch-off": "#a6adb3",
+            "switch-on": "#229af0",
+            "switch-thumb": "#ffffff",
+            "tab-inactive": "#1a1d21",
+            "tab-active": "#0d7fcf",
+            "chip": "#229af01a",
+            "badge": "#229af0",
+            "badge-text": "#ffffff",
+            "skeleton": "#f1f1f3",
+            "media": "#000000",
+            "outgoing": "#efffde",
+            "incoming": "#ffffff",
+            "link-text": "#2172ab",
+            "muted-text": "#6b6d6e",
+            "caption-text": "#6d6d72",
+            "danger-text": "#cc2929",
+            "success-text": "#207e25",
+            "warning-text": "#9c6100",
+            "button-fill": "#1b7bc0"
+          },
+          "sources": [
+            "android-colors",
+            "android-glass",
+            "weba-variables",
+            "ios-day-overlays"
+          ],
+          "derived": [
+            "link-text",
+            "muted-text",
+            "caption-text",
+            "danger-text",
+            "success-text",
+            "warning-text",
+            "button-fill"
+          ],
+          "notes": "Unlisted values are direct representations or semantic aliases of source colors. Derived text/fill values move toward black or white in 1% steps to reach WCAG 4.5:1 on default canvas, surface, navigation and glass bases for foreground roles, and against on-accent for the button fill; raw source colors remain available."
+        },
+        "dark": {
+          "values": {
+            "canvas": "#000000",
+            "surface": "#181819",
+            "text": "#ffffff",
+            "secondary-text": "#ffffff6e",
+            "section-text": "#7d7d7d",
+            "placeholder": "#7d7d7d",
+            "accent": "#64b5ef",
+            "on-accent": "#000000",
+            "link": "#57a7e0",
+            "danger": "#ee686f",
+            "success": "#61d36b",
+            "warning": "#ffaa00",
+            "separator": "#000000",
+            "outline": "#ffffff16",
+            "pressed": "#ffffff16",
+            "input": "#1e1e1e",
+            "nav": "#232326",
+            "glass-target": "#232324",
+            "menu": "#1e1e1e",
+            "scrim": "#00000080",
+            "switch-off": "#606060",
+            "switch-on": "#459ce3",
+            "switch-thumb": "#181819",
+            "tab-inactive": "#ffffff",
+            "tab-active": "#229af0",
+            "chip": "#64b5ef1a",
+            "badge": "#64b5ef",
+            "badge-text": "#000000",
+            "skeleton": "#232326",
+            "media": "#000000",
+            "outgoing": "#366caf",
+            "incoming": "#1f2123",
+            "link-text": "#57a7e0",
+            "muted-text": "#8a8a8a",
+            "caption-text": "#8a8a8a",
+            "danger-text": "#ee686f",
+            "success-text": "#61d36b",
+            "warning-text": "#ffaa00",
+            "button-fill": "#64b5ef"
+          },
+          "sources": [
+            "android-night",
+            "android-glass",
+            "weba-variables",
+            "ios-night-overlays",
+            "android-dark-fallback"
+          ],
+          "derived": [
+            "link-text",
+            "muted-text",
+            "caption-text",
+            "danger-text",
+            "success-text",
+            "warning-text",
+            "button-fill"
+          ],
+          "notes": "Unlisted values are direct representations or semantic aliases of source colors. Derived text/fill values move toward black or white in 1% steps to reach WCAG 4.5:1 on default canvas, surface, navigation and glass bases for foreground roles, and against on-accent for the button fill; raw source colors remain available. Night glass tab colors follow native fallback keys; switch thumb maps to the Night windowBackgroundWhite value. Primary action accent maps to Night dialogButton."
+        }
+      },
+      "dimensions": {
+        "values": {
+          "navHeight": 56,
+          "navHit": 44,
+          "navRadius": 23,
+          "tabHeight": 56,
+          "tabItemHeight": 48,
+          "tabInset": 4,
+          "tabOuterMargin": 8,
+          "tabMaxWidth": 344,
+          "tabIconSize": 24,
+          "tabLabelSize": 12,
+          "listMinHeight": 50,
+          "listInset": 16,
+          "listGap": 16,
+          "sectionRadius": 24,
+          "cardRadius": 16,
+          "sheetRadius": 32,
+          "menuRadius": 16,
+          "buttonHeightSmall": 36,
+          "buttonHeightMedium": 40,
+          "buttonHeightLarge": 48,
+          "buttonRadius": 24,
+          "inputRadius": 16,
+          "inputHeight": 48,
+          "switchWidth": 37,
+          "switchHeight": 24,
+          "switchTrackWidth": 31,
+          "switchTrackHeight": 14,
+          "switchThumb": 16,
+          "switchThumbOuter": 20,
+          "switchTravel": 17,
+          "switchThumbStart": -3,
+          "profileAvatar": 96,
+          "hairline": 1,
+          "tabSelectionRadius": 24,
+          "tabSelectionTint": 0.09
+        },
+        "sources": [
+          "android-toolbar",
+          "android-tabs",
+          "android-tab-layout",
+          "android-tab-container",
+          "android-row",
+          "android-switch",
+          "webk-variables",
+          "weba-variables",
+          "weba-buttons",
+          "android-selection-fill"
+        ],
+        "notes": "Native tab, toolbar, row and switch geometry; CSS profile avatar size, touch-area and content control dimensions are adaptive web mappings."
+      },
+      "typography": {
+        "values": {
+          "family": "Roboto, \"Segoe UI\", system-ui, sans-serif",
+          "familyRtl": "\"Vazirmatn\", Roboto, Tahoma, system-ui, sans-serif",
+          "weightRegular": 400,
+          "weightMedium": 500,
+          "weightSemibold": 500,
+          "weightBold": 700,
+          "profileTitle": [
+            28,
+            34
+          ],
+          "sectionTitle": [
+            20,
+            24
+          ],
+          "navigationTitle": [
+            20,
+            24
+          ],
+          "body": [
+            16,
+            24
+          ],
+          "bodySecondary": [
+            14,
+            20
+          ],
+          "caption": [
+            13,
+            18
+          ],
+          "tiny": [
+            11,
+            16
+          ],
+          "tab": [
+            12,
+            16
+          ],
+          "titleLarge": [
+            28,
+            34
+          ],
+          "title1": [
+            28,
+            34
+          ],
+          "title2": [
+            24,
+            32
+          ],
+          "title3": [
+            20,
+            24
+          ],
+          "headline": [
+            16,
+            20
+          ],
+          "subheadline1": [
+            16,
+            20
+          ],
+          "subheadline2": [
+            14,
+            20
+          ],
+          "caption1": [
+            13,
+            18
+          ],
+          "caption2": [
+            11,
+            16
+          ]
+        },
+        "sources": [
+          "android-row",
+          "android-tab-view",
+          "weba-font",
+          "weba-profile",
+          "weba-stars"
+        ],
+        "notes": "Roboto-based, 16sp row and 13sp subtitle, 12dp tab source; line heights and larger titles are web mappings. No native font files bundled."
+      }
+    }
+  },
+  "shared": {
+    "spacing": {
+      "values": [
+        0,
+        4,
+        8,
+        16,
+        24,
+        32,
+        48
+      ],
+      "sources": [
+        "weba-spacing"
+      ],
+      "notes": "16px root conversion of rem scale."
+    },
+    "webGeometry": {
+      "values": {
+        "buttonRadius": 28,
+        "buttonTinyRadius": 18,
+        "modalRadius": 32,
+        "menuRadius": 16,
+        "listRadius": 16,
+        "islandRadius": 24,
+        "paneRadius": 24,
+        "smallRadius": 10,
+        "tinyRadius": 6,
+        "messageRadius": 15,
+        "messageSmallRadius": 6,
+        "feedGap": 12,
+        "feedInsetInline": 9,
+        "feedInsetBlock": 12,
+        "feedMetaSize": 13,
+        "feedMetaLineHeight": 16,
+        "feedPreviewSize": 14,
+        "feedPreviewLineHeight": 18,
+        "reactionHeight": 30,
+        "reactionRadius": 28,
+        "storyProgressRadius": 2,
+        "giftRadius": 10,
+        "giftPadding": 10,
+        "menuMinWidth": 216,
+        "menuPaddingBlock": 8,
+        "menuItemPaddingBlock": 12,
+        "menuItemPaddingInline": 16,
+        "modalMaxWidth": 384,
+        "messageMaxWidth": 760,
+        "sidePanelWidth": 424,
+        "columnHeaderHeight": 64,
+        "middleHeaderHeight": 48,
+        "folderRailWidth": 72
+      },
+      "sources": [
+        "weba-variables",
+        "weba-news",
+        "weba-reaction",
+        "weba-story",
+        "weba-gift",
+        "weba-menu",
+        "weba-menu-row",
+        "weba-modal"
+      ],
+      "notes": "Values converted from rem using the upstream 16px root; feed preview is compact, expanded posts use body typography."
+    },
+    "breakpoints": {
+      "values": {
+        "handheldMax": 600,
+        "twoPaneMin": 601,
+        "threePaneMin": 926,
+        "wideMin": 1276,
+        "ultrawideMin": 1921
+      },
+      "sources": [
+        "weba-layout",
+        "weba-layout-wide"
+      ],
+      "notes": "Browser reference; panel count depends on available room and task."
+    },
+    "material": {
+      "values": {
+        "lightTint": 0.72,
+        "darkTint": 0.7,
+        "blurRadius": 20,
+        "saturation": 1.8,
+        "lightEdge": "#ffffffd9",
+        "lightReflection": "#ffffff8c",
+        "lightRim": "#ffffff33",
+        "darkEdge": "#ffffff1a",
+        "darkReflection": "#ffffff0d",
+        "darkRim": "#ffffff08",
+        "shadowGlass": "0 4px 20px -4px #00000029, 0 0 0 1px #00000008",
+        "shadowIsland": "0 1px 4px #0000000d",
+        "shadowPane": "0 1px 5px -1px #00000036",
+        "shadowFooter": "0 1px 8px 1px #0000001f"
+      },
+      "sources": [
+        "weba-variables",
+        "weba-glass",
+        "weba-glass-fallback",
+        "ios-glass",
+        "android-material"
+      ],
+      "notes": "Web A numerics for faithful browser material; independent rendering cannot reproduce native Metal/RenderNode lens optics."
+    },
+    "feedback": {
+      "values": {
+        "star": "#ffaa00",
+        "giftUncommon": "#40a920",
+        "giftRare": "#11aabe",
+        "giftEpic": "#955cdb",
+        "giftLegendary": "#bf7600",
+        "giftTint": 0.15,
+        "reactionInactiveAlpha": 0.1,
+        "avatarMediaRatio": "9:16",
+        "minTarget": 44,
+        "minTargetAndroid": 48,
+        "emojiRelativeSize": 1.25,
+        "storyUnreadFrom": "#34c578",
+        "storyUnreadTo": "#3ca3f3",
+        "storyFriendFrom": "#c9eb38",
+        "storyFriendTo": "#09c167"
+      },
+      "sources": [
+        "weba-variables",
+        "ios-chat",
+        "android-toolbar",
+        "ios-nav",
+        "weba-story",
+        "weba-ring-color"
+      ],
+      "notes": "Stars/rarity and emoji size are sourced. Media ratio and target sizes are product accessibility/geometry decisions; Android target follows its 48 dp landscape toolbar."
+    },
+    "messageExamples": {
+      "values": {
+        "iosDayOutgoing": "#e1ffc7",
+        "iosNightOutgoingGradient": [
+          "#61bcf9",
+          "#0088ff"
+        ],
+        "iosNightIncoming": "#1d1d1de6",
+        "androidDefaultOutgoing": "#efffde",
+        "androidNightOutgoing": "#366caf"
+      },
+      "sources": [
+        "ios-chat",
+        "ios-night-chat",
+        "android-colors",
+        "android-night"
+      ],
+      "notes": "Conversation colors are research references. Social feed content stays on foreground surface with text readable across its entire width."
+    }
+  },
+  "webReference": {
+    "paletteLightDark": {
+      "primary": [
+        "#3390EC",
+        "#8774E1"
+      ],
+      "background": [
+        "#FFFFFF",
+        "#212121"
+      ],
+      "background-compact-menu": [
+        "#FFFFFFBB",
+        "#212121DD"
+      ],
+      "background-secondary": [
+        "#F4F4F5",
+        "#0F0F0F"
+      ],
+      "background-secondary-accent": [
+        "#E4E4E5",
+        "#191919"
+      ],
+      "background-own": [
+        "#E1FFC7",
+        "#766AC8"
+      ],
+      "background-selected": [
+        "#F4F4F5",
+        "#2C2C2C"
+      ],
+      "text": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "text-secondary": [
+        "#707579",
+        "#AAAAAA"
+      ],
+      "borders": [
+        "#DADCE0",
+        "#303030"
+      ],
+      "dividers": [
+        "#C8C6CC",
+        "#3B3B3D"
+      ],
+      "links": [
+        "#3390EC",
+        "#8774E1"
+      ],
+      "default-shadow": [
+        "#72727240",
+        "#1010109c"
+      ],
+      "active": [
+        "#00C73E",
+        "#8774E1"
+      ],
+      "success": [
+        "#00C73E",
+        "#00C73E"
+      ],
+      "message-reaction": [
+        "#ebf3fd",
+        "#2b2a35"
+      ],
+      "message-reaction-own": [
+        "#c6eab2",
+        "#675CAF"
+      ]
+    },
+    "sources": [
+      "weba-palette",
+      "weba-font",
+      "weba-layout",
+      "weba-variables"
+    ],
+    "notes": "Web A is the implementation reference, with its own separate purple dark accent. Mobile variants retain their platform palettes."
+  },
+  "additionalThemesAndClients": {
+    "iosTinted": {
+      "accent": "#2ea6ff",
+      "mainTransform": [
+        1.024,
+        0.585,
+        0.25
+      ],
+      "canvasTransform": [
+        1.024,
+        0.573,
+        0.18
+      ],
+      "selectionTransform": [
+        1.03,
+        0.585,
+        0.12
+      ],
+      "separatorTransform": [
+        1.033,
+        0.426,
+        0.34
+      ],
+      "sources": [
+        "ios-tinted"
+      ]
+    },
+    "androidBlueNight": {
+      "canvas": "#151e27",
+      "surface": "#1d2733",
+      "text": "#ffffff",
+      "link": "#5eabe1",
+      "switch": "#61a3d7",
+      "nav": "#242d39",
+      "sources": [
+        "android-tinted"
+      ]
+    },
+    "desktopDay": {
+      "surface": "#ffffff",
+      "text": "#000000",
+      "hover": "#f1f1f1",
+      "muted": "#999999",
+      "accent": "#40a7e3",
+      "sources": [
+        "desktop-day"
+      ]
+    },
+    "desktopNight": {
+      "surface": "#17212b",
+      "text": "#f5f5f5",
+      "hover": "#232e3c",
+      "muted": "#708499",
+      "accent": "#5288c1",
+      "sources": [
+        "desktop-night"
+      ]
+    },
+    "webk": {
+      "radius": [
+        12,
+        16,
+        24
+      ],
+      "hoverAlpha": 0.08,
+      "breakpoints": [
+        600,
+        1680
+      ],
+      "themeTile": [
+        72,
+        96
+      ],
+      "sources": [
+        "webk-variables",
+        "webk-theme"
+      ]
+    }
+  },
+  "telegramThemeOverrides": {
+    "variables": {
+      "canvas": "--tg-theme-secondary-bg-color",
+      "surface": "--tg-theme-section-bg-color",
+      "text": "--tg-theme-text-color",
+      "secondary-text": "--tg-theme-hint-color",
+      "section-text": "--tg-theme-section-header-text-color",
+      "placeholder": "--tg-theme-hint-color",
+      "accent": "--tg-theme-button-color",
+      "button-fill": "--tg-theme-button-color",
+      "on-accent": "--tg-theme-button-text-color",
+      "link": "--tg-theme-link-color",
+      "link-text": "--tg-theme-link-color",
+      "muted-text": "--tg-theme-hint-color",
+      "caption-text": "--tg-theme-section-header-text-color",
+      "danger": "--tg-theme-destructive-text-color",
+      "danger-text": "--tg-theme-destructive-text-color",
+      "nav": "--tg-theme-header-bg-color",
+      "glass-target": "--tg-theme-bottom-bar-bg-color",
+      "separator": "--tg-theme-section-separator-color",
+      "tab-active": "--tg-theme-accent-text-color"
+    },
+    "source": "https://core.telegram.org/bots/webapps#themeparams",
+    "notes": "Applied only when following Telegram. Explicit light/dark use native defaults. Host values may be customized independently; retain host-provided button foreground and semantic text."
+  }
+}

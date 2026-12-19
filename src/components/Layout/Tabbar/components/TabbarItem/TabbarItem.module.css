@@ -1,52 +1,72 @@
 .wrapper {
   display: flex;
+  position: relative;
+  isolation: isolate;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 6px;
-
-  flex: 1 0 0;
-  max-inline-size: 100%;
+  gap: 2px;
+  flex: 1 1 0;
+  min-height: var(--tg-native-tab-item-height);
   min-inline-size: 0;
-
-  padding: 12px 16px 16px;
+  padding: 2px 6px;
   margin: 0;
   border: none;
+  border-radius: var(--tg-native-tab-selection-radius);
   background: transparent;
   text-decoration: none;
-
-  transition: 0.15s ease-out;
-  color: var(--tgui--secondary_hint_color);
+  color: var(--tg-native-resolved-tab-inactive);
+  transition: color var(--tg-native-tab-motion-duration)
+    var(--tg-native-tab-motion-ease);
 }
 
-.wrapper--ios {
-  padding: 8px 12px 4px;
-  gap: 4px;
+.lens {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--tg-native-resolved-pressed);
+  background: color-mix(
+    in srgb,
+    var(--tg-native-resolved-accent) var(--tg-native-tab-selection-tint),
+    transparent
+  );
 }
 
 .wrapper--selected {
-  color: var(--tgui--link_color);
-}
-
-.wrapper--selected:not(.wrapper--ios) .icon {
-  background: var(--tgui--secondary_fill);
+  color: var(--tg-native-resolved-tab-active);
 }
 
 .icon {
-  display: flex;
-  justify-content: center;
-  min-width: 64px;
-  padding: 2px 10px;
-  border-radius: 35px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  block-size: var(--tg-native-tab-icon-size);
+  inline-size: var(--tg-native-tab-icon-size);
 }
 
-.wrapper--ios .icon {
-  padding: 0;
+.icon svg {
+  max-width: 100%;
+  max-height: 100%;
 }
 
-.text {
+.wrapper .text {
+  font-size: var(--tg-native-tab-size);
+  line-height: var(--tg-native-tab-line);
+  font-weight: var(--tg-native-weight-medium);
   white-space: nowrap;
   max-inline-size: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.wrapper.wrapper--selected .text {
+  color: var(--tg-native-resolved-link-text);
+  font-weight: var(--tg-native-weight-semibold);
+}
+
+.wrapper:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -2px;
 }

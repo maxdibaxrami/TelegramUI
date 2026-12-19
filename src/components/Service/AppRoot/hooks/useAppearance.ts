@@ -41,5 +41,5 @@ export const useAppearance = (
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [appearanceProp]);
 
-  return appearance;
+  return appearanceProp ?? appearance;
 };

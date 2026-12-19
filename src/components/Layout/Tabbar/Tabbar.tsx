@@ -1,10 +1,11 @@
 'use client';
 
-import { ReactElement } from 'react';
+import { ReactElement, useId } from 'react';
 import styles from './Tabbar.module.css';
 
 import { classNames } from 'helpers/classNames';
-import { usePlatform } from 'hooks/usePlatform';
+
+import { LayoutGroup } from 'motion/react';
 
 import {
   FixedLayout,
@@ -27,19 +28,26 @@ export interface TabbarProps extends FixedLayoutProps {
  *
  * The component adapts its styling based on the platform, providing a consistent look and feel across different devices.
  */
-export const Tabbar = ({ children, className, ...restProps }: TabbarProps) => {
-  const platform = usePlatform();
+export const Tabbar = ({
+  children,
+  className,
+  vertical = 'bottom',
+  ...restProps
+}: TabbarProps) => {
+  const layoutId = useId();
 
   return (
     <FixedLayout
+      vertical={vertical}
       className={classNames(
         styles.wrapper,
-        platform === 'ios' && styles['wrapper--ios'],
+        styles[vertical],
+        'tg-native-glass',
         className,
       )}
       {...restProps}
     >
-      {children}
+      <LayoutGroup id={layoutId}>{children}</LayoutGroup>
     </FixedLayout>
   );
 };

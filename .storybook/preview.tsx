@@ -27,11 +27,36 @@ const preview: Preview = {
     platform: {
       name: 'Platform',
       description: 'Platform for components',
-      defaultValue: 'base',
+      defaultValue: 'android',
       toolbar: {
         icon: 'mobile',
-        items: [{ value: 'base', title: 'Android / Base' }, { value: 'ios', title: 'iOS' }],
+        items: [
+          { value: 'android', title: 'Android' },
+          { value: 'ios', title: 'iOS' },
+        ],
         title: 'Platform',
+        dynamicTitle: true,
+      },
+    },
+    material: {
+      description: 'Floating glass material',
+      toolbar: {
+        title: 'Material',
+        items: [
+          { value: 'auto', title: 'Glass' },
+          { value: 'off', title: 'Opaque' },
+        ],
+        dynamicTitle: true,
+      },
+    },
+    motion: {
+      description: 'Motion preference',
+      toolbar: {
+        title: 'Motion',
+        items: [
+          { value: 'system', title: 'System' },
+          { value: 'reduced', title: 'Reduced' },
+        ],
         dynamicTitle: true,
       },
     },
@@ -58,7 +83,13 @@ const preview: Preview = {
     },
   },
 
-  initialGlobals: { platform: 'base', theme: 'light', direction: 'ltr' },
+  initialGlobals: {
+    platform: 'android',
+    theme: 'light',
+    direction: 'ltr',
+    material: 'auto',
+    motion: 'system',
+  },
 
   decorators: [StrictDecorator, AppRootDecorator, AppearanceDecorator],
 

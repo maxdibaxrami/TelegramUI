@@ -1,6 +1,6 @@
 .wrapper--base {
   position: relative;
-  padding: 20px 22px 16px 22px;
+  padding: 20px var(--tg-native-list-inset) 12px;
   background: var(--tgui--bg_color);
 }
 
@@ -12,7 +12,7 @@
   text-overflow: ellipsis;
 
   top: 6px;
-  left: 32px;
+  inset-inline-start: 24px;
   /* We can't use the right option because it will be stretched, and we need the container to be small if the text is short */
   max-width: calc(100% - 32px * 2 - 22px);
 
@@ -51,7 +51,7 @@
 }
 
 .wrapper--base .body {
-  border-radius: 14px;
+  border-radius: var(--tg-native-input-radius);
   box-shadow: 0 0 0 2px var(--tgui--outline);
 }
 
@@ -72,10 +72,14 @@
 }
 
 .wrapper--ios .body {
-  border-radius: 12px;
+  border-radius: var(--tg-native-input-radius);
   background: var(--tgui--bg_color);
 }
 
 .wrapper--ios.wrapper--error .body {
   box-shadow: 0 0 0 1.5px var(--tgui--destructive_text_color);
+}
+
+.body:focus-within {
+  box-shadow: 0 0 0 2px var(--tg-native-resolved-link-text);
 }

@@ -8,10 +8,9 @@ export default defineConfig({
   root,
   resolve: {
     alias: Object.fromEntries(
-      ['components', 'helpers', 'hooks', 'icons', 'types'].map((name) => [
-        name,
-        resolve(root, 'src', name),
-      ])
+      ['components', 'helpers', 'hooks', 'icons', 'types', 'styles'].map(
+        (name) => [name, resolve(root, 'src', name)]
+      )
     ),
   },
   build: {
@@ -23,7 +22,12 @@ export default defineConfig({
     },
     cssCodeSplit: false,
     rollupOptions: {
-      external: [/^react(?:-dom)?(?:\/|$)/, /^@floating-ui\//, /^vaul(?:\/|$)/],
+      external: [
+        /^react(?:-dom)?(?:\/|$)/,
+        /^@floating-ui\//,
+        /^vaul(?:\/|$)/,
+        /^motion(?:\/|$)/,
+      ],
       onwarn(warning, warn) {
         if (warning.code === 'MODULE_LEVEL_DIRECTIVE') return;
         warn(warning);

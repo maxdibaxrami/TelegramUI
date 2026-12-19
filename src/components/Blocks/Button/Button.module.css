@@ -4,7 +4,7 @@
   justify-content: center;
 
   border: none;
-  border-radius: 8px;
+  border-radius: var(--tg-native-button-radius);
   text-decoration: none;
   box-sizing: border-box;
 
@@ -22,7 +22,8 @@
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 0.15s ease-out;
+  transition: opacity var(--tg-native-press-duration)
+    var(--tg-native-press-ease);
   background: var(--tgui--bg_color);
 }
 
@@ -34,7 +35,8 @@
 }
 
 .content {
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+  white-space: normal;
   text-overflow: ellipsis;
   overflow: hidden;
   z-index: var(--tgui--z-index--simple);
@@ -56,23 +58,32 @@
 }
 
 .wrapper--s {
-  height: 36px;
+  min-height: max(
+    var(--tg-native-button-height-small),
+    var(--tg-native-min-target)
+  );
   min-width: 34px;
   gap: 6px;
 
   padding: 8px 12px;
-  border-radius: 20px;
+  border-radius: calc(var(--tg-native-button-height-small) / 2);
 }
 
 .wrapper--m {
-  height: 42px;
+  min-height: max(
+    var(--tg-native-button-height-medium),
+    var(--tg-native-min-target)
+  );
   min-width: 42px;
   gap: 8px;
   padding: 8px 14px;
 }
 
 .wrapper--l {
-  height: 50px;
+  min-height: max(
+    var(--tg-native-button-height-large),
+    var(--tg-native-min-target)
+  );
   gap: 10px;
   padding: 10px 20px;
 }
@@ -131,7 +142,7 @@
 }
 
 .wrapper--ios.wrapper--m {
-  border-radius: 12px;
+  border-radius: var(--tg-native-button-radius);
 }
 
 .wrapper--ios::after {

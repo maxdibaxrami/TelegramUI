@@ -24,13 +24,15 @@ const sizeStyles = {
  * Provides a visual indicator for loading states across different platforms. It automatically selects
  * an appropriate spinner style based on the current platform, allowing for a consistent user experience.
  */
-export const Spinner = ({ size = 'm', className }: SpinnerProps) => {
+export const Spinner = ({ size = 'm', className, ...props }: SpinnerProps) => {
   const platform = usePlatform();
 
   const Component = platform === 'ios' ? IOSSpinner : BaseSpinner;
   return (
     <div
       role="status"
+      aria-label="Loading"
+      {...props}
       className={classNames(
         styles.wrapper,
         platform === 'ios' && styles['wrapper--ios'],

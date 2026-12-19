@@ -25,7 +25,9 @@
     "format:fix": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md,mdx}\"",
     "dev": "storybook dev -p 6006",
     "storybook:build": "storybook build",
-    "build:library": "vite build --config scripts/vite.config.ts && npm run build:types"
+    "build:library": "npm run design:check && vite build --config scripts/vite.config.ts && npm run build:types",
+    "design:generate": "node scripts/generate-design.mjs",
+    "design:check": "node scripts/generate-design.mjs --check"
   },
   "repository": {
     "type": "git",
@@ -80,6 +82,7 @@
     "@floating-ui/core": "^1.7.4",
     "@floating-ui/react-dom": "^2.1.7",
     "@floating-ui/utils": "^0.2.10",
+    "motion": "^15.0.3",
     "vaul": "^1.1.2"
   },
   "resolutions": {

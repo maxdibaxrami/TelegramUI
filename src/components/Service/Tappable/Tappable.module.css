@@ -2,7 +2,8 @@
   position: relative;
   isolation: isolate;
   cursor: pointer;
-  transition: opacity 0.15s ease-out;
+  transition: opacity var(--tg-native-press-duration)
+    var(--tg-native-press-ease);
 }
 
 .wrapper[readonly] {

@@ -3,3 +3,8 @@
   inset: 0;
   z-index: var(--tgui--z-index--overlay);
 }
+
+.wrapper[data-vaul-overlay][data-vaul-snap-points] {
+  animation-duration: var(--tg-native-sheet-dim-duration);
+  transition-duration: var(--tg-native-sheet-dim-duration);
+}

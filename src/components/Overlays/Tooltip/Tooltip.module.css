@@ -1,9 +1,9 @@
 .wrapper {
   padding: 10px;
-  border-radius: 12px;
+  border-radius: var(--tg-native-small-radius);
   color: var(--tgui--black);
   background: var(--tgui--white);
-  box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: var(--tg-native-shadow-glass);
 }
 
 .wrapper--dark {
@@ -21,6 +21,6 @@
 }
 
 .wrapper--ios .wrapper--dark {
-  backdrop-filter: blur(50px);
-  -webkit-backdrop-filter: blur(50px);
+  backdrop-filter: var(--tg-native-glass-filter);
+  -webkit-backdrop-filter: var(--tg-native-glass-filter);
 }

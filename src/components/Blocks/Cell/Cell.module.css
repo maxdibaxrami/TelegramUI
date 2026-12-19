@@ -1,10 +1,11 @@
 .wrapper {
-  --tgui--cell--middle--padding: 16px 0;
+  --tgui--cell--middle--padding: 12px 0;
 
   display: flex;
   align-items: center;
-  gap: 24px;
-  padding: 0 24px;
+  gap: var(--tg-native-list-gap);
+  padding: 0 var(--tg-native-list-inset);
+  min-height: var(--tg-native-list-min-height);
 }
 
 .wrapper--ios {
@@ -12,7 +13,7 @@
 }
 
 .wrapper--hovered {
-  background: var(--tgui--tertiary_bg_color);
+  background: var(--tg-native-resolved-pressed);
 }
 
 .before,
@@ -74,6 +75,11 @@
 
 @media (hover: hover) and (pointer: fine) {
   .wrapper:hover {
-    background: var(--tgui--tertiary_bg_color);
+    background: var(--tg-native-resolved-pressed);
   }
+}
+
+.wrapper:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -2px;
 }

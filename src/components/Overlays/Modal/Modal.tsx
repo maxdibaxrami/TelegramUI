@@ -16,6 +16,7 @@ import { useAppRootContext } from 'hooks/useAppRootContext';
 
 import { Drawer } from 'vaul';
 
+import { VisuallyHidden } from 'components/Service/VisuallyHidden/VisuallyHidden';
 import { ModalClose } from './components/ModalClose/ModalClose';
 import { ModalHeader } from './components/ModalHeader/ModalHeader';
 import { ModalOverlay } from './components/ModalOverlay/ModalOverlay';
@@ -28,6 +29,8 @@ export interface ModalProps extends Omit<
   open?: boolean;
   /** Callback fired upon state change, facilitating open/close state synchronization. */
   onOpenChange?: (open: boolean) => void;
+  /** Accessible title for a sheet, especially when using custom header content. */
+  accessibleTitle?: string;
   /** Custom header component to display at the top of the modal. */
   header?: ReactNode;
   /** Custom component for the modal's overlay backdrop. */
@@ -72,6 +75,7 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
       open,
       onOpenChange,
       header,
+      accessibleTitle,
       className,
       children,
       nested,
@@ -116,8 +120,14 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
           <Drawer.Content
             ref={ref}
             className={classNames(styles.wrapper, className)}
+            aria-describedby={restProps['aria-describedby']}
             {...restProps}
           >
+            {(accessibleTitle || restProps['aria-label']) && (
+              <VisuallyHidden Component={Drawer.Title}>
+                {accessibleTitle || restProps['aria-label']}
+              </VisuallyHidden>
+            )}
             {header}
             <div className={styles.body}>{children}</div>
           </Drawer.Content>

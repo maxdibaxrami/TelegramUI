@@ -88,4 +88,17 @@ The library was skillfully crafted by [mainsmirnov](https://github.com/mainsmirn
 
 This fork tracks the React 19 modernization of TelegramUI. In the Sotial monorepo, use `pnpm storybook` to develop components and `pnpm build:ui` to build the application-consumed package. From a standalone checkout, use `npm ci`, `npm run dev`, `npm run build`, and `npm run storybook:build`.
 
-Add stories alongside components. The toolbar provides iOS/base platform, light/dark appearance, and LTR/RTL direction. The Accessibility panel reports issues in the active story. Keep changes reusable and use the TelegramUI theme tokens so they can be contributed upstream.
+Add stories alongside components. The toolbar provides native iOS and Android variants, light/dark appearance, LTR/RTL direction, glass opacity and motion preferences. The Accessibility panel reports issues in the active story.
+
+### Native design foundations
+
+The source of truth is `src/styles/design-tokens.json` and `src/styles/motion-tokens.json`, with pinned native and web client source references. Run `npm run design:generate` after editing these tokens. This produces the scoped CSS and typed Motion presets. The package build verifies that the generated files are current. From the monorepo, use `pnpm design:sync` to update the root copies too.
+
+```tsx
+<AppRoot platform="ios" appearance="dark" themeMode="native">
+  <NavigationHeader title="Profile" />
+  <GlassSurface shape="group">Content</GlassSurface>
+</AppRoot>
+```
+
+Choose `platform="android"` for Android, with legacy `base` still supported. `themeMode="telegram"` honors injected custom theme parameters with native fallbacks. Use `glass="off"` to force opaque material and `reducedMotion` for the application motion preference. The `Design system/Native foundations` stories show compositions across platforms. Independently authored visual primitives and tokens retain the existing MIT license and source attribution. Native messenger asset/code licenses are documented in the token source records.

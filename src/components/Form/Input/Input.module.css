@@ -1,10 +1,12 @@
 .wrapper {
   padding: 12px 16px;
   gap: 12px;
+  min-height: var(--tg-native-input-height);
+  box-sizing: border-box;
 }
 
 .wrapper--ios {
-  min-height: 48px;
+  min-height: var(--tg-native-input-height);
 }
 
 .input {

@@ -16,7 +16,7 @@ const meta = {
     'children',
     'overlayComponent',
     'snapPoints',
-    'fadeFromIndex',
+    'fadeFromIndex'
   ),
 } satisfies Meta<typeof Modal>;
 
@@ -40,6 +40,7 @@ const DecoratorFullScreen: Decorator = (StoryComponent) => (
 
 export const Playground: Story = {
   args: {
+    accessibleTitle: 'Example dialog',
     header: <Modal.Header>Only iOS header</Modal.Header>,
     trigger: <Button size="m">Open modal</Button>,
     children: (

@@ -5,3 +5,18 @@
 .wrapper--ios {
   color: var(--tgui--hint_color);
 }
+
+.wrapper > svg {
+  display: block;
+  animation: native-spin var(--tg-native-spinner-duration) linear infinite;
+}
+
+.wrapper--ios > svg {
+  animation-timing-function: steps(8);
+}
+
+@keyframes native-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
