@@ -28,3 +28,28 @@ export const Playground: StoryObj<SelectProps> = {
     </List>
   ),
 };
+
+export const InlineSetting: StoryObj<SelectProps> = {
+  render: () => (
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        gap: 16,
+        width: 300,
+      }}
+    >
+      <span>Profile visibility</span>
+      <Select
+        layout="inline"
+        aria-label="Profile visibility"
+        defaultValue="followers"
+      >
+        <option value="everyone">Everyone</option>
+        <option value="followers">Followers</option>
+        <option value="nobody">Nobody</option>
+      </Select>
+    </div>
+  ),
+};

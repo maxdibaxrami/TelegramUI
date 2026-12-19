@@ -6,7 +6,7 @@
   appearance: none;
 
   padding-block: 12px;
-  padding-inline: 16px 58px;
+  padding-inline: 16px 44px;
 
   width: 100%;
   border: none;
@@ -24,4 +24,19 @@
   transform: translateY(-50%);
   color: var(--tgui--secondary_hint_color);
   pointer-events: none;
+}
+
+.inline .select {
+  color: var(--tg-native-resolved-link-text);
+  padding-block: 4px;
+  padding-inline: 8px 36px;
+  min-block-size: var(--tg-native-min-target);
+  min-inline-size: 112px;
+  max-inline-size: 180px;
+  text-overflow: ellipsis;
+}
+
+.inline .chevron {
+  inset-inline-end: 8px;
+  color: var(--tg-native-resolved-link-text);
 }

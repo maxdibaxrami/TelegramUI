@@ -83,3 +83,16 @@
 .body:focus-within {
   box-shadow: 0 0 0 2px var(--tg-native-resolved-link-text);
 }
+
+.wrapper--base.wrapper--inline {
+  padding: 0;
+}
+
+.wrapper--inline .body {
+  box-shadow: none;
+  background: transparent;
+}
+
+.wrapper--inline .body:focus-within {
+  box-shadow: 0 0 0 2px var(--tg-native-resolved-link-text);
+}

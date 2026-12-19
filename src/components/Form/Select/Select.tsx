@@ -21,6 +21,8 @@ export interface SelectProps
     SelectHTMLAttributes<HTMLSelectElement> {
   /** Children elements, typically `option` elements to be rendered within the select. */
   children: ReactNode;
+  /** Inline setting value or a complete field. */
+  layout?: 'field' | 'inline';
 }
 
 /**
@@ -29,7 +31,18 @@ export interface SelectProps
  * for platform-specific typography. The `FormInput` wrapper facilitates the inclusion of headers and status messages.
  */
 export const Select = forwardRef<HTMLSelectElement, SelectProps>(
-  ({ header, before, status, className, ...restProps }, ref) => {
+  (
+    {
+      header,
+      before,
+      status,
+      className,
+      layout = 'field',
+      disabled,
+      ...restProps
+    },
+    ref,
+  ) => {
     const platform = usePlatform();
 
     const TypographyComponent = platform === 'ios' ? Text : Subheadline;
@@ -38,9 +51,12 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
         header={header}
         before={before}
         status={status}
+        layout={layout}
+        disabled={disabled}
         className={classNames(
           styles.wrapper,
           platform === 'ios' && styles['wrapper--ios'],
+          layout === 'inline' && styles.inline,
           className,
         )}
       >
@@ -48,6 +64,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
           Component="select"
           className={styles.select}
           multiple={false}
+          disabled={disabled}
           ref={ref}
           {...restProps}
         />

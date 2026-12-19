@@ -24,7 +24,10 @@ export interface FormPublicProps {
 }
 
 export interface FormInputProps
-  extends FormPublicProps, HTMLAttributes<HTMLLabelElement> {}
+  extends FormPublicProps, HTMLAttributes<HTMLLabelElement> {
+  /** Compact presentation for a control inside a settings row. */
+  layout?: 'field' | 'inline';
+}
 
 const platformStyles = {
   base: styles['wrapper--base'],
@@ -45,6 +48,7 @@ export const FormInput = forwardRef<HTMLDivElement, FormInputProps>(
   (
     {
       status,
+      layout = 'field',
       header,
       before,
       after,
@@ -77,6 +81,7 @@ export const FormInput = forwardRef<HTMLDivElement, FormInputProps>(
         className={classNames(
           styles.wrapper,
           platformStyles[platform],
+          layout === 'inline' && styles['wrapper--inline'],
           formStatusStyles[formStatus],
           disabled && styles['wrapper--disabled'],
         )}
