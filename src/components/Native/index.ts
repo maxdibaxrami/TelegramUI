@@ -3,6 +3,7 @@ export * from './GiftTile';
 export * from './GlassSurface';
 export * from './NavigationHeader';
 export * from './ProfileHeader';
+export * from './ProfileStats';
 export * from './ReactionPill';
 export * from './StoryProgress';
 export * from './StoryRing';

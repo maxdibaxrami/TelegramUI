@@ -295,3 +295,49 @@
   justify-content: center;
   gap: var(--tg-native-space-2);
 }
+
+.profileStats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--tg-native-space-3);
+}
+
+.profileStatItem {
+  min-inline-size: 80px;
+  min-block-size: var(--tg-native-min-target);
+}
+
+.profileStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--tg-native-space-1);
+  min-block-size: var(--tg-native-min-target);
+  padding: var(--tg-native-space-1) var(--tg-native-space-2);
+  border-radius: var(--tg-native-nav-radius);
+  color: var(--tg-native-resolved-text);
+  text-decoration: none;
+}
+
+.profileStat:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -2px;
+}
+
+.profileStatValue {
+  font-size: var(--tg-native-section-title-size);
+  line-height: var(--tg-native-section-title-line);
+  font-weight: var(--tg-native-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.profileStatLabel {
+  color: var(--tg-native-resolved-muted-text);
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+}
