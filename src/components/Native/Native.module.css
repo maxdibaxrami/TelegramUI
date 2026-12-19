@@ -341,3 +341,109 @@
   font-size: var(--tg-native-caption-size);
   line-height: var(--tg-native-caption-line);
 }
+
+.postCard,
+.composerPanel {
+  display: grid;
+  gap: var(--tg-native-space-2);
+  min-inline-size: 0;
+  padding: var(--tg-native-space-3);
+  border-radius: var(--tg-native-card-radius);
+  background: var(--tg-native-resolved-surface);
+  color: var(--tg-native-resolved-text);
+  corner-shape: squircle;
+}
+.postHeader,
+.composerHeader {
+  display: flex;
+  align-items: center;
+  min-inline-size: 0;
+  gap: var(--tg-native-space-2);
+}
+.postAvatar {
+  flex: none;
+}
+.postIdentity {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.postAuthor {
+  font-size: var(--tg-native-body-size);
+  font-weight: var(--tg-native-weight-semibold);
+  line-height: var(--tg-native-body-line);
+}
+.postMetadata,
+.postContext {
+  color: var(--tg-native-resolved-muted-text);
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+}
+.postMenu {
+  flex: none;
+}
+.postBody,
+.composerBody {
+  font-size: var(--tg-native-body-size);
+  line-height: var(--tg-native-body-line);
+  overflow-wrap: anywhere;
+  min-inline-size: 0;
+}
+.postActions,
+.composerFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+}
+.composerControls {
+  margin-inline-start: auto;
+  min-inline-size: 0;
+}
+.composerFooter {
+  justify-content: space-between;
+}
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  border-radius: var(--tg-native-card-radius);
+  overflow: hidden;
+}
+.mediaGrid[data-count='1'] {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mediaGrid[data-count='3'] > :first-child {
+  grid-column: span 2;
+}
+.mediaGrid[data-count='3'] > :first-child img {
+  max-block-size: 220px;
+}
+.mediaTile {
+  min-inline-size: 0;
+  overflow: hidden;
+  background: var(--tg-native-resolved-pressed);
+}
+.mediaTile > button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  cursor: pointer;
+}
+.mediaTile img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  max-block-size: 360px;
+  object-fit: cover;
+}
+.mediaGrid:not([data-count='1']) .mediaTile img {
+  aspect-ratio: 1;
+}
+.mediaTile button:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -3px;
+}
