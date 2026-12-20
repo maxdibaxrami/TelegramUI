@@ -550,3 +550,51 @@
   block-size: var(--tg-native-reaction-height);
   border-radius: var(--tg-native-reaction-radius);
 }
+
+.sharePreview {
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-3);
+  padding: var(--tg-native-space-3);
+  border-radius: var(--tg-native-card-radius, 12px);
+  background: var(--tgui--secondary_bg_color);
+}
+
+.sharePreviewIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--tg-native-space-6);
+  height: var(--tg-native-space-6);
+  color: var(--tgui--link_color);
+}
+
+.sharePreviewText {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sharePreviewTitle {
+  font-weight: 600;
+  color: var(--tgui--text_color);
+}
+
+.sharePreviewDescription,
+.activityMeta {
+  font-size: 13px;
+  color: var(--tgui--hint_color);
+}
+
+.activityMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.activityUnread {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--tgui--link_color);
+}
