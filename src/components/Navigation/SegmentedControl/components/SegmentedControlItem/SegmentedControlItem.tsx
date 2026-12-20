@@ -28,6 +28,8 @@ export const SegmentedControlItem = ({
   return (
     <Tappable
       role="tab"
+      type="button"
+      aria-selected={!!selected}
       Component="button"
       className={classNames(
         styles.wrapper,

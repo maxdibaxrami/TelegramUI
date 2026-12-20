@@ -4,7 +4,8 @@
   text-overflow: ellipsis;
   flex: 1 1 0;
   max-inline-size: 100%;
-  padding: 10px 24px;
+  padding: 10px var(--tg-native-space-2);
+  min-block-size: var(--tg-native-min-target);
   border: none;
   border-radius: inherit;
   background: transparent;
@@ -13,5 +14,10 @@
 }
 
 .wrapper--ios {
-  padding: 6px 24px;
+  padding: 6px var(--tg-native-space-2);
+}
+
+.wrapper:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -2px;
 }

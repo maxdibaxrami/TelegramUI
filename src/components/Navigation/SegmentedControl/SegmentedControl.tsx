@@ -1,4 +1,12 @@
-import { Children, HTMLAttributes, isValidElement, ReactElement } from 'react';
+import {
+  Children,
+  cloneElement,
+  CSSProperties,
+  HTMLAttributes,
+  isValidElement,
+  KeyboardEvent,
+  ReactElement,
+} from 'react';
 import styles from './SegmentedControl.module.css';
 
 import { classNames } from 'helpers/classNames';
@@ -22,6 +30,7 @@ export interface SegmentedControlProps extends HTMLAttributes<HTMLDivElement> {
 export const SegmentedControl = ({
   className,
   children,
+  onKeyDown,
   ...restProps
 }: SegmentedControlProps) => {
   const platform = usePlatform();
@@ -33,7 +42,36 @@ export const SegmentedControl = ({
     return isValidElement(option) && option.props.selected;
   });
 
-  const translateX = `translateX(${100 * checkedIndex}%)`;
+  const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    onKeyDown?.(event);
+    if (
+      event.defaultPrevented ||
+      !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)
+    ) {
+      return;
+    }
+    const tabs = Array.from(
+      event.currentTarget.querySelectorAll<HTMLButtonElement>(
+        '[role="tab"]:not(:disabled)',
+      ),
+    );
+    const index = tabs.indexOf(document.activeElement as HTMLButtonElement);
+    if (index < 0 || !tabs.length) {
+      return;
+    }
+    const rtl = getComputedStyle(event.currentTarget).direction === 'rtl';
+    const delta = event.key === 'ArrowRight' ? (rtl ? -1 : 1) : rtl ? 1 : -1;
+    const next =
+      event.key === 'Home'
+        ? 0
+        : event.key === 'End'
+          ? tabs.length - 1
+          : (index + delta + tabs.length) % tabs.length;
+    event.preventDefault();
+    tabs[next]?.focus();
+    tabs[next]?.click();
+  };
+
   return (
     <div
       role="tablist"
@@ -43,19 +81,28 @@ export const SegmentedControl = ({
         className,
       )}
       {...restProps}
+      onKeyDown={handleKeyDown}
     >
       <div className={styles.body}>
         {checkedIndex > -1 && (
           <div
             aria-hidden
             className={styles.slider}
-            style={{
-              width: `${100 / childrenAsArray.length}%`,
-              transform: translateX,
-            }}
+            style={
+              {
+                width: `${100 / childrenAsArray.length}%`,
+                '--segment-offset': `${100 * checkedIndex}%`,
+              } as CSSProperties
+            }
           />
         )}
-        {children}
+        {childrenAsArray.map((item, index) =>
+          cloneElement(item, {
+            tabIndex:
+              item.props.tabIndex ??
+              (index === Math.max(checkedIndex, 0) ? 0 : -1),
+          }),
+        )}
       </div>
     </div>
   );

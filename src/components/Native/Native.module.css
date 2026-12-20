@@ -447,3 +447,106 @@
   outline: 2px solid var(--tg-native-resolved-link-text);
   outline-offset: -3px;
 }
+
+.searchField {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--tg-native-min-target);
+  min-inline-size: 0;
+  gap: var(--tg-native-space-1);
+  padding-inline: var(--tg-native-space-2);
+  border-radius: var(--tg-native-input-radius);
+  background: var(--tg-native-resolved-input);
+  color: var(--tg-native-resolved-muted-text);
+}
+.searchField:focus-within {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: -2px;
+}
+.searchLeading {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.searchInput {
+  flex: 1;
+  min-inline-size: 0;
+  min-block-size: var(--tg-native-min-target);
+  border: 0;
+  outline: none;
+  padding: 0;
+  background: transparent;
+  color: var(--tg-native-resolved-text);
+  font: inherit;
+  font-size: var(--tg-native-body-size);
+}
+.searchInput::placeholder {
+  color: var(--tg-native-resolved-muted-text);
+}
+.searchInput::-webkit-search-cancel-button {
+  appearance: none;
+}
+.searchClear {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--tg-native-resolved-muted-text);
+  min-inline-size: var(--tg-native-min-target);
+  min-block-size: var(--tg-native-min-target);
+  padding: 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+.searchClear:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  border-radius: var(--tg-native-input-radius);
+}
+.skeletonHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+}
+.skeletonAvatar {
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 50%;
+  flex: none;
+}
+.skeletonIdentity {
+  display: grid;
+  gap: var(--tg-native-space-1);
+  flex: 1;
+}
+.skeletonName {
+  block-size: 16px;
+  inline-size: 44%;
+  border-radius: var(--tg-native-space-1);
+}
+.skeletonMeta {
+  block-size: 12px;
+  inline-size: 30%;
+  border-radius: var(--tg-native-space-1);
+}
+.skeletonLines {
+  display: grid;
+  gap: var(--tg-native-space-2);
+  padding-block: var(--tg-native-space-1);
+}
+.skeletonLine,
+.skeletonShort {
+  block-size: 16px;
+  border-radius: var(--tg-native-space-1);
+}
+.skeletonShort {
+  inline-size: 72%;
+}
+.skeletonActions {
+  display: flex;
+  gap: var(--tg-native-space-2);
+}
+.skeletonActions > div {
+  inline-size: 48px;
+  block-size: var(--tg-native-reaction-height);
+  border-radius: var(--tg-native-reaction-radius);
+}

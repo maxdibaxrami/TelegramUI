@@ -56,3 +56,28 @@ export const Playground: StoryObj<SegmentedControlProps> = {
     ),
   ],
 };
+
+const modes = [
+  { value: 'for-you', label: 'For You' },
+  { value: 'following', label: 'Following' },
+  { value: 'chronological', label: 'Latest' },
+];
+const FeedModesComponent = () => {
+  const [selected, setSelected] = useState(modes[0].value);
+  return (
+    <SegmentedControl aria-label="Feed mode">
+      {modes.map(({ label, value }) => (
+        <SegmentedControl.Item
+          key={value}
+          selected={selected === value}
+          onClick={() => setSelected(value)}
+        >
+          {label}
+        </SegmentedControl.Item>
+      ))}
+    </SegmentedControl>
+  );
+};
+export const FeedModes: StoryObj<SegmentedControlProps> = {
+  render: FeedModesComponent,
+};
