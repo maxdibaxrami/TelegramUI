@@ -609,7 +609,11 @@
   padding-inline: var(--tg-native-space-3);
   border-radius: 999px;
   border: 1px solid color-mix(in srgb, var(--tg-native-star) 35%, transparent);
-  background: color-mix(in srgb, var(--tg-native-star) 12%, var(--tg-native-resolved-surface));
+  background: color-mix(
+    in srgb,
+    var(--tg-native-star) 12%,
+    var(--tg-native-resolved-surface)
+  );
   color: var(--tg-native-resolved-text);
   font: inherit;
   font-variant-numeric: tabular-nums;
@@ -617,7 +621,11 @@
 }
 .starChipSelected {
   border-color: var(--tg-native-star);
-  background: color-mix(in srgb, var(--tg-native-star) 24%, var(--tg-native-resolved-surface));
+  background: color-mix(
+    in srgb,
+    var(--tg-native-star) 24%,
+    var(--tg-native-resolved-surface)
+  );
   font-weight: var(--tg-native-weight-semibold);
 }
 .starChip:focus-visible {
@@ -703,4 +711,132 @@
   font-size: var(--tg-native-caption-size);
   line-height: var(--tg-native-caption-line);
   color: var(--tg-native-resolved-muted-text);
+}
+
+.pollCard {
+  display: grid;
+  gap: var(--tg-native-space-2);
+  background: var(--tgui--section_bg_color);
+  border-radius: var(--tg-native-card-radius);
+  padding: var(--tg-native-space-3);
+}
+.pollQuestion {
+  font-size: var(--tg-native-body-size);
+  line-height: var(--tg-native-body-line);
+  font-weight: 600;
+  color: var(--tgui--text_color);
+}
+.pollOptions {
+  display: grid;
+  gap: var(--tg-native-space-1);
+}
+.pollOption {
+  background: transparent;
+  border: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+  min-height: var(--tg-native-list-min-height);
+  padding: var(--tg-native-space-1) 0;
+  text-align: start;
+  color: var(--tgui--text_color);
+  font: inherit;
+  cursor: pointer;
+}
+.pollOption:disabled {
+  cursor: default;
+}
+.pollCheck {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--tgui--hint_color);
+  border-radius: 50%;
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-size: var(--tg-native-caption-size);
+}
+.pollMultiple {
+  border-radius: 5px;
+}
+.pollOption[aria-pressed='true'] .pollCheck {
+  background: var(--tg-native-resolved-button-fill);
+  border-color: var(--tg-native-resolved-button-fill);
+  color: var(--tg-native-resolved-on-accent);
+}
+.pollOptionMain {
+  display: grid;
+  gap: var(--tg-native-space-1);
+  flex: 1;
+  min-width: 0;
+}
+.pollOptionLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--tg-native-space-2);
+  overflow-wrap: anywhere;
+}
+.pollResult {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  color: var(--tgui--hint_color);
+  font-size: var(--tg-native-caption-size);
+}
+.pollTrack {
+  display: block;
+  background: var(--tgui--secondary_bg_color);
+  height: 5px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.pollTrack > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--tgui--link_color);
+}
+.pollFooter,
+.communityMeta {
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+  color: var(--tgui--hint_color);
+}
+.communityCard {
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+  padding: var(--tg-native-space-3);
+  border-radius: var(--tg-native-card-radius);
+  background: var(--tgui--section_bg_color);
+}
+.communityAvatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--tg-native-space-6);
+  height: var(--tg-native-space-6);
+  border-radius: 50%;
+  background: var(--tgui--secondary_bg_color);
+  color: var(--tgui--link_color);
+}
+.communityDetails {
+  display: grid;
+  gap: var(--tg-native-space-1);
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.communityTitle {
+  font-size: var(--tg-native-body-size);
+  line-height: var(--tg-native-body-line);
+  font-weight: 600;
+}
+.communityDescription {
+  font-size: var(--tg-native-body-secondary-size);
+  line-height: var(--tg-native-body-secondary-line);
+  color: var(--tgui--hint_color);
+}
+.communityAction {
+  flex: none;
 }
