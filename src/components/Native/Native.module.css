@@ -598,3 +598,109 @@
   flex: none;
   background: var(--tgui--link_color);
 }
+
+.starChip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--tg-native-space-1);
+  min-inline-size: 72px;
+  min-block-size: var(--tg-native-min-target);
+  padding-inline: var(--tg-native-space-3);
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--tg-native-star) 35%, transparent);
+  background: color-mix(in srgb, var(--tg-native-star) 12%, var(--tg-native-resolved-surface));
+  color: var(--tg-native-resolved-text);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.starChipSelected {
+  border-color: var(--tg-native-star);
+  background: color-mix(in srgb, var(--tg-native-star) 24%, var(--tg-native-resolved-surface));
+  font-weight: var(--tg-native-weight-semibold);
+}
+.starChip:focus-visible {
+  outline: 2px solid var(--tg-native-resolved-link-text);
+  outline-offset: 2px;
+}
+.starChip:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.starGlyph {
+  color: var(--tg-native-star);
+  line-height: 1;
+}
+.starAmountValue {
+  font-weight: var(--tg-native-weight-semibold);
+}
+.starUnit {
+  font-size: var(--tg-native-caption-size);
+  color: var(--tg-native-resolved-muted-text);
+}
+
+.starSummary {
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--tg-native-space-2);
+  padding: var(--tg-native-space-3);
+  border-radius: var(--tg-native-card-radius);
+  background: var(--tg-native-resolved-surface);
+  color: var(--tg-native-resolved-text);
+  border: 1px solid color-mix(in srgb, var(--tg-native-star) 28%, transparent);
+}
+.starSummaryHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+  min-inline-size: 0;
+}
+.starSummaryBadge {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 36px;
+  block-size: 36px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--tg-native-star) 16%, transparent);
+  color: var(--tg-native-star);
+  font-size: 18px;
+}
+.starSummaryTitleWrap {
+  flex: 1;
+  min-inline-size: 0;
+}
+.starSummaryTitle {
+  font-weight: var(--tg-native-weight-semibold);
+  overflow-wrap: anywhere;
+}
+.starSummarySubtitle {
+  font-size: var(--tg-native-caption-size);
+  color: var(--tg-native-resolved-muted-text);
+}
+.starSummaryStatus {
+  font-size: var(--tg-native-caption-size);
+  color: var(--tg-native-resolved-muted-text);
+}
+.starSummaryValueRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--tg-native-space-2);
+  font-variant-numeric: tabular-nums;
+}
+.starSummaryAmount {
+  font-size: var(--tg-native-section-title-size);
+  line-height: var(--tg-native-section-title-line);
+  font-weight: var(--tg-native-weight-semibold);
+}
+.starSummaryUnit {
+  font-size: var(--tg-native-secondary-body-size);
+  color: var(--tg-native-resolved-muted-text);
+}
+.starSummaryDisclosure {
+  margin: 0;
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+  color: var(--tg-native-resolved-muted-text);
+}

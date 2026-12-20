@@ -12,5 +12,7 @@ export * from './ProfileStats';
 export * from './ReactionPill';
 export * from './SearchField';
 export * from './SharePreview';
+export * from './StarAmountChip';
+export * from './StarSummaryCard';
 export * from './StoryProgress';
 export * from './StoryRing';
