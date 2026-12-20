@@ -56,7 +56,7 @@ export const PollCard = ({
             <span
               className={classNames(
                 styles.pollCheck,
-                multiple && styles.pollMultiple
+                multiple && styles.pollMultiple,
               )}
               aria-hidden="true"
             >
