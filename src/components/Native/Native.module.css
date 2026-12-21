@@ -840,3 +840,110 @@
 .communityAction {
   flex: none;
 }
+
+.walletSummary {
+  display: grid;
+  gap: var(--tg-native-space-3);
+  padding: var(--tg-native-space-3);
+  border-radius: var(--tg-native-card-radius);
+  background: var(--tg-native-resolved-surface);
+  color: var(--tg-native-resolved-text);
+}
+.walletHeading {
+  display: flex;
+  align-items: center;
+  gap: var(--tg-native-space-2);
+}
+.walletIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--tg-native-space-6);
+  height: var(--tg-native-space-6);
+  border-radius: var(--tg-native-card-radius);
+  background: color-mix(in srgb, var(--tg-native-resolved-link-text) 12%, transparent);
+  color: var(--tg-native-resolved-link-text);
+}
+.walletIdentity { flex: 1; min-width: 0; }
+.walletTitle { font-weight: var(--tg-native-weight-semibold); }
+.walletNetwork, .walletStatus, .walletDetail {
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+  color: var(--tg-native-resolved-muted-text);
+}
+.walletStatus { text-align: end; }
+.walletAddress {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  background: var(--tg-native-resolved-canvas);
+  padding: var(--tg-native-space-2);
+  border-radius: var(--tg-native-card-radius);
+  font-size: var(--tg-native-caption-size);
+}
+.transferAmount {
+  font-size: var(--tg-native-section-title-size);
+  line-height: var(--tg-native-section-title-line);
+  font-weight: var(--tg-native-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+.transferRows { margin: 0; }
+.transferRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: var(--tg-native-space-2);
+  padding-block: var(--tg-native-space-2);
+  border-block-start: 1px solid var(--tg-native-resolved-separator);
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+}
+.transferRow dt { color: var(--tg-native-resolved-muted-text); }
+.transferRow dd { margin: 0; text-align: end; overflow-wrap: anywhere; }
+.walletStatus[data-tone='success'] { color: var(--tg-native-resolved-success-text); }
+.walletStatus[data-tone='danger'] { color: var(--tg-native-resolved-danger-text); }
+
+.membershipPlan,
+.exclusivePreview {
+  display: grid;
+  gap: var(--tg-native-space-3);
+  padding: var(--tg-native-space-3);
+  color: var(--tg-native-resolved-text);
+  background: var(--tg-native-resolved-surface);
+  border-radius: var(--tg-native-card-radius);
+}
+
+.membershipPrice {
+  font-size: var(--tg-native-section-title-size);
+  line-height: var(--tg-native-section-title-line);
+  font-weight: var(--tg-native-weight-semibold);
+  color: var(--tg-native-resolved-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 132px), 1fr));
+  gap: var(--tg-native-space-2);
+  margin: 0;
+}
+.metricTile {
+  min-width: 0;
+  display: grid;
+  gap: var(--tg-native-space-1);
+  border-radius: var(--tg-native-card-radius);
+  background: var(--tg-native-resolved-surface);
+  color: var(--tg-native-resolved-text);
+  padding: var(--tg-native-space-3);
+}
+.metricTile dt {
+  color: var(--tg-native-resolved-muted-text);
+  font-size: var(--tg-native-caption-size);
+  line-height: var(--tg-native-caption-line);
+}
+.metricTile dd {
+  margin: 0;
+  font-size: var(--tg-native-section-title-size);
+  line-height: var(--tg-native-section-title-line);
+  font-weight: var(--tg-native-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
